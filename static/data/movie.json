@@ -103,7 +103,7 @@
         "2026-09-19(奥斯汀奇幻电影节)"
       ],
       "rating": {
-        "count": 2709,
+        "count": 2730,
         "max": 10,
         "star_count": 2.5,
         "value": 5.4
@@ -273,7 +273,7 @@
         "1989-06-02(多伦多首映)"
       ],
       "rating": {
-        "count": 908861,
+        "count": 909024,
         "max": 10,
         "star_count": 4.5,
         "value": 9.2
@@ -421,7 +421,7 @@
         "2026-10-05(中国大陆)"
       ],
       "rating": {
-        "count": 264842,
+        "count": 265912,
         "max": 10,
         "star_count": 3.5,
         "value": 7.3
@@ -532,7 +532,7 @@
         "2026-07-02(日本)"
       ],
       "rating": {
-        "count": 12850,
+        "count": 12858,
         "max": 10,
         "star_count": 3.5,
         "value": 6.6
@@ -692,142 +692,6 @@
   },
   {
     "charts": [],
-    "comment": "惊悚的变异",
-    "create_time": "2026-10-12 21:36:00",
-    "id": 4964448512,
-    "is_editable": false,
-    "is_private": false,
-    "platforms": [],
-    "rating": {
-      "count": 1,
-      "max": 5,
-      "star_count": 4,
-      "value": 4
-    },
-    "sharing_text": "我的评分：★★★★ 惊悚的变异 https://www.douban.com/doubanapp/dispatch/movie/3262111 来自@豆瓣App",
-    "sharing_url": "https://www.douban.com/doubanapp/dispatch?uri=/subject/3262111/interest/4964448512",
-    "status": "done",
-    "subject": {
-      "actors": [
-        {
-          "name": "妮卡·福特曼"
-        },
-        {
-          "name": "基斯·斯扎拉巴基克"
-        },
-        {
-          "name": "吉姆·卡明斯"
-        },
-        {
-          "name": "凯文·迈克尔·理查德森"
-        },
-        {
-          "name": "胡凯莉"
-        },
-        {
-          "name": "布鲁斯·巴克林纳"
-        },
-        {
-          "name": "哈尔·斯帕克斯"
-        },
-        {
-          "name": "杰夫·贝内特"
-        },
-        {
-          "name": "吉姆·皮多克"
-        },
-        {
-          "name": "菲尔·莫里斯"
-        },
-        {
-          "name": "格蕾·德丽斯勒"
-        },
-        {
-          "name": "莫里斯·拉马奇"
-        },
-        {
-          "name": "柯克·贝利"
-        },
-        {
-          "name": "Lia Sargent"
-        },
-        {
-          "name": "Bob Neill"
-        },
-        {
-          "name": "David Zyler"
-        }
-      ],
-      "album_no_interact": false,
-      "article_intros": [],
-      "card_subtitle": "2008 / 美国 / 科幻 动画 恐怖 / Chuck Patton / 妮卡·福特曼 基斯·斯扎拉巴基克",
-      "color_scheme": {
-        "_base_color": [
-          0.06392694063926939,
-          0.30801687763713076,
-          0.9294117647058824
-        ],
-        "_avg_color": [
-          0.06122448979591836,
-          0.5212765957446809,
-          0.3686274509803922
-        ],
-        "primary_color_light": "725c4f",
-        "primary_color_dark": "4c3d34",
-        "secondary_color": "f9f6f4",
-        "is_dark": true
-      },
-      "controversy_reason": "",
-      "cover_url": "https://dou.img.lithub.cc/movie/3262111.jpg",
-      "directors": [
-        {
-          "name": "Chuck Patton"
-        }
-      ],
-      "genres": [
-        "科幻",
-        "动画",
-        "恐怖"
-      ],
-      "has_linewatch": false,
-      "honor_infos": [],
-      "id": "3262111",
-      "is_released": true,
-      "is_show": false,
-      "null_rating_reason": "",
-      "pic": {
-        "large": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p1762708435.jpg",
-        "normal": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p1762708435.jpg"
-      },
-      "pubdate": [
-        "2008-10-28(美国)"
-      ],
-      "rating": {
-        "count": 5768,
-        "max": 10,
-        "star_count": 3.5,
-        "value": 6.9
-      },
-      "release_date": null,
-      "sharing_url": "https://www.douban.com/doubanapp/dispatch/movie/3262111",
-      "subtype": "movie",
-      "title": "死亡空间：坍塌",
-      "type": "movie",
-      "uri": "douban://douban.com/movie/3262111",
-      "url": "https://movie.douban.com/subject/3262111/",
-      "vendor_desc": "",
-      "vendor_icons": [],
-      "year": "2008"
-    },
-    "tags": [
-      "恐怖",
-      "科幻"
-    ],
-    "vote_count": 0,
-    "media_type": "movie"
-  },
-  {
-    "charts": [],
     "comment": "",
     "create_time": "2026-08-18 19:05:12",
     "id": 4922739447,
@@ -961,7 +825,7 @@
         "2026-07-30(中国大陆)"
       ],
       "rating": {
-        "count": 51760,
+        "count": 51787,
         "max": 10,
         "star_count": 3.5,
         "value": 6.5
@@ -976,136 +840,6 @@
       "vendor_desc": "",
       "vendor_icons": [],
       "year": "2026"
-    },
-    "tags": [
-      "悬疑"
-    ],
-    "vote_count": 0,
-    "media_type": "movie"
-  },
-  {
-    "charts": [],
-    "comment": "",
-    "create_time": "2026-08-18 19:04:54",
-    "id": 4922739236,
-    "is_editable": false,
-    "is_private": false,
-    "platforms": [],
-    "rating": {
-      "count": 1,
-      "max": 5,
-      "star_count": 4,
-      "value": 4
-    },
-    "sharing_text": "我的评分：★★★★ https://www.douban.com/doubanapp/dispatch/movie/26614088 来自@豆瓣App",
-    "sharing_url": "https://www.douban.com/doubanapp/dispatch?uri=/subject/26614088/interest/4922739236",
-    "status": "done",
-    "subject": {
-      "actors": [
-        {
-          "name": "陈伟霆"
-        },
-        {
-          "name": "张艺兴"
-        },
-        {
-          "name": "赵丽颖"
-        },
-        {
-          "name": "应灏铭"
-        },
-        {
-          "name": "袁冰妍"
-        },
-        {
-          "name": "王闯"
-        },
-        {
-          "name": "张铭恩"
-        },
-        {
-          "name": "王木遥"
-        },
-        {
-          "name": "张鲁一"
-        },
-        {
-          "name": "李宗翰"
-        },
-        {
-          "name": "李乃文"
-        },
-        {
-          "name": "郑国霖"
-        },
-        {
-          "name": "杨紫茳"
-        },
-        {
-          "name": "胡耘豪"
-        }
-      ],
-      "album_no_interact": false,
-      "article_intros": [],
-      "card_subtitle": "2016 / 中国大陆 / 剧情 悬疑 / 梁胜权 / 陈伟霆 张艺兴",
-      "color_scheme": {
-        "_base_color": [
-          0.5592592592592592,
-          0.7627118644067796,
-          0.23137254901960785
-        ],
-        "_avg_color": [
-          0.5621468926553672,
-          0.6413043478260869,
-          0.3607843137254902
-        ],
-        "primary_color_light": "1b5372",
-        "primary_color_dark": "12374c",
-        "secondary_color": "f4f8f9",
-        "is_dark": true
-      },
-      "controversy_reason": "",
-      "cover_url": "https://dou.img.lithub.cc/movie/26614088.jpg",
-      "directors": [
-        {
-          "name": "梁胜权"
-        }
-      ],
-      "genres": [
-        "剧情",
-        "悬疑"
-      ],
-      "has_linewatch": true,
-      "honor_infos": [],
-      "id": "26614088",
-      "is_released": true,
-      "is_show": false,
-      "null_rating_reason": "",
-      "pic": {
-        "large": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2370960514.jpg",
-        "normal": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2370960514.jpg"
-      },
-      "pubdate": [
-        "2016-07-04(中国大陆)"
-      ],
-      "rating": {
-        "count": 169359,
-        "max": 10,
-        "star_count": 3.5,
-        "value": 7.2
-      },
-      "release_date": null,
-      "sharing_url": "https://www.douban.com/doubanapp/dispatch/movie/26614088",
-      "subtype": "tv",
-      "title": "老九门",
-      "type": "tv",
-      "uri": "douban://douban.com/tv/26614088",
-      "url": "https://movie.douban.com/subject/26614088/",
-      "vendor_desc": "",
-      "vendor_icons": [
-        "https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png"
-      ],
-      "year": "2016"
     },
     "tags": [
       "悬疑"
@@ -1222,7 +956,7 @@
         "2026-06-11(中国大陆)"
       ],
       "rating": {
-        "count": 199278,
+        "count": 199370,
         "max": 10,
         "star_count": 4,
         "value": 7.5
@@ -1237,8 +971,8 @@
       "vendor_desc": "",
       "vendor_icons": [
         "https://img9.doubanio.com/f/frodo/fbc90f355fc45d5d2056e0d88c697f9414b56b44/pics/vendors/tencent.png",
-        "https://img2.doubanio.com/f/frodo/8e1b7f8b48804cf759fc411e75d62c5ffd4f8f42/pics/vendors/migu_video.png",
-        "https://img3.doubanio.com/f/frodo/6fa5caade3ca480ccd95f455ee4d195ee342eb90/pics/vendors/youku.png"
+        "https://img9.doubanio.com/f/frodo/88a62f5e0cf9981c910e60f4421c3e66aac2c9bc/pics/vendors/bilibili.png",
+        "https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png"
       ],
       "year": "2025"
     },
@@ -1480,7 +1214,7 @@
         "2026-02-14(中国大陆网络)"
       ],
       "rating": {
-        "count": 5883,
+        "count": 5885,
         "max": 10,
         "star_count": 3,
         "value": 6.2
@@ -1495,8 +1229,8 @@
       "vendor_desc": "",
       "vendor_icons": [
         "https://img9.doubanio.com/f/frodo/fbc90f355fc45d5d2056e0d88c697f9414b56b44/pics/vendors/tencent.png",
-        "https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png",
-        "https://img3.doubanio.com/f/frodo/6fa5caade3ca480ccd95f455ee4d195ee342eb90/pics/vendors/youku.png"
+        "https://img3.doubanio.com/f/frodo/6fa5caade3ca480ccd95f455ee4d195ee342eb90/pics/vendors/youku.png",
+        "https://img9.doubanio.com/f/frodo/88a62f5e0cf9981c910e60f4421c3e66aac2c9bc/pics/vendors/bilibili.png"
       ],
       "year": "2026"
     },
@@ -1638,7 +1372,7 @@
         "2026-01-23(美国/中国大陆)"
       ],
       "rating": {
-        "count": 44668,
+        "count": 44681,
         "max": 10,
         "star_count": 2,
         "value": 4.3
@@ -1868,7 +1602,7 @@
         "2025-07-18(中国大陆)"
       ],
       "rating": {
-        "count": 554491,
+        "count": 554721,
         "max": 10,
         "star_count": 4,
         "value": 7.5
@@ -1883,7 +1617,7 @@
       "vendor_desc": "",
       "vendor_icons": [
         "https://img9.doubanio.com/f/frodo/fbc90f355fc45d5d2056e0d88c697f9414b56b44/pics/vendors/tencent.png",
-        "https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png",
+        "https://img9.doubanio.com/f/frodo/88a62f5e0cf9981c910e60f4421c3e66aac2c9bc/pics/vendors/bilibili.png",
         "https://img3.doubanio.com/f/frodo/6fa5caade3ca480ccd95f455ee4d195ee342eb90/pics/vendors/youku.png"
       ],
       "year": "2025"
@@ -1996,7 +1730,7 @@
         "2020-12-11(中国大陆)"
       ],
       "rating": {
-        "count": 67071,
+        "count": 67079,
         "max": 10,
         "star_count": 4,
         "value": 7.5
@@ -2011,8 +1745,8 @@
       "vendor_desc": "",
       "vendor_icons": [
         "https://img9.doubanio.com/f/frodo/fbc90f355fc45d5d2056e0d88c697f9414b56b44/pics/vendors/tencent.png",
-        "https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png",
-        "https://img3.doubanio.com/f/frodo/6fa5caade3ca480ccd95f455ee4d195ee342eb90/pics/vendors/youku.png"
+        "https://img3.doubanio.com/f/frodo/6fa5caade3ca480ccd95f455ee4d195ee342eb90/pics/vendors/youku.png",
+        "https://img9.doubanio.com/f/frodo/88a62f5e0cf9981c910e60f4421c3e66aac2c9bc/pics/vendors/bilibili.png"
       ],
       "year": "2019"
     },
@@ -2148,7 +1882,7 @@
         "2025-10-10(美国)"
       ],
       "rating": {
-        "count": 6993,
+        "count": 6997,
         "max": 10,
         "star_count": 3,
         "value": 5.7
@@ -2318,7 +2052,7 @@
         "2022-06-10(美国/中国大陆)"
       ],
       "rating": {
-        "count": 271321,
+        "count": 271338,
         "max": 10,
         "star_count": 3,
         "value": 6.1
@@ -2470,7 +2204,7 @@
         "2018-06-15(中国大陆)"
       ],
       "rating": {
-        "count": 409252,
+        "count": 409271,
         "max": 10,
         "star_count": 3.5,
         "value": 6.6
@@ -2485,8 +2219,8 @@
       "vendor_desc": "",
       "vendor_icons": [
         "https://img9.doubanio.com/f/frodo/fbc90f355fc45d5d2056e0d88c697f9414b56b44/pics/vendors/tencent.png",
-        "https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png",
-        "https://img9.doubanio.com/f/frodo/88a62f5e0cf9981c910e60f4421c3e66aac2c9bc/pics/vendors/bilibili.png"
+        "https://img9.doubanio.com/f/frodo/88a62f5e0cf9981c910e60f4421c3e66aac2c9bc/pics/vendors/bilibili.png",
+        "https://img3.doubanio.com/f/frodo/6fa5caade3ca480ccd95f455ee4d195ee342eb90/pics/vendors/youku.png"
       ],
       "year": "2018"
     },
@@ -2612,7 +2346,7 @@
         "2015-06-10(中国大陆)"
       ],
       "rating": {
-        "count": 478988,
+        "count": 479019,
         "max": 10,
         "star_count": 4,
         "value": 7.8
@@ -2627,8 +2361,8 @@
       "vendor_desc": "",
       "vendor_icons": [
         "https://img9.doubanio.com/f/frodo/fbc90f355fc45d5d2056e0d88c697f9414b56b44/pics/vendors/tencent.png",
-        "https://img9.doubanio.com/f/frodo/88a62f5e0cf9981c910e60f4421c3e66aac2c9bc/pics/vendors/bilibili.png",
-        "https://img3.doubanio.com/f/frodo/6fa5caade3ca480ccd95f455ee4d195ee342eb90/pics/vendors/youku.png"
+        "https://img3.doubanio.com/f/frodo/6fa5caade3ca480ccd95f455ee4d195ee342eb90/pics/vendors/youku.png",
+        "https://img9.doubanio.com/f/frodo/88a62f5e0cf9981c910e60f4421c3e66aac2c9bc/pics/vendors/bilibili.png"
       ],
       "year": "2015"
     },
@@ -2741,7 +2475,7 @@
         "2002-01-23(中国大陆)"
       ],
       "rating": {
-        "count": 140949,
+        "count": 140965,
         "max": 10,
         "star_count": 3.5,
         "value": 7.4
@@ -2756,8 +2490,8 @@
       "vendor_desc": "",
       "vendor_icons": [
         "https://img9.doubanio.com/f/frodo/fbc90f355fc45d5d2056e0d88c697f9414b56b44/pics/vendors/tencent.png",
-        "https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png",
-        "https://img3.doubanio.com/f/frodo/6fa5caade3ca480ccd95f455ee4d195ee342eb90/pics/vendors/youku.png"
+        "https://img3.doubanio.com/f/frodo/6fa5caade3ca480ccd95f455ee4d195ee342eb90/pics/vendors/youku.png",
+        "https://img9.doubanio.com/f/frodo/88a62f5e0cf9981c910e60f4421c3e66aac2c9bc/pics/vendors/bilibili.png"
       ],
       "year": "2001"
     },
@@ -2870,7 +2604,7 @@
         "1997-08-07(中国大陆)"
       ],
       "rating": {
-        "count": 176016,
+        "count": 176035,
         "max": 10,
         "star_count": 4,
         "value": 7.6
@@ -3000,7 +2734,7 @@
         "2013-08-20(中国大陆 3D)"
       ],
       "rating": {
-        "count": 362422,
+        "count": 362441,
         "max": 10,
         "star_count": 4,
         "value": 8.3
@@ -3016,7 +2750,7 @@
       "vendor_icons": [
         "https://img9.doubanio.com/f/frodo/fbc90f355fc45d5d2056e0d88c697f9414b56b44/pics/vendors/tencent.png",
         "https://img9.doubanio.com/f/frodo/88a62f5e0cf9981c910e60f4421c3e66aac2c9bc/pics/vendors/bilibili.png",
-        "https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png"
+        "https://img3.doubanio.com/f/frodo/6fa5caade3ca480ccd95f455ee4d195ee342eb90/pics/vendors/youku.png"
       ],
       "year": "1993"
     },
@@ -3138,7 +2872,7 @@
         "2025-07-02(中国大陆)"
       ],
       "rating": {
-        "count": 148190,
+        "count": 148216,
         "max": 10,
         "star_count": 3,
         "value": 5.7
@@ -3152,113 +2886,13 @@
       "url": "https://movie.douban.com/subject/36743767/",
       "vendor_desc": "",
       "vendor_icons": [
-        "https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png",
-        "https://img9.doubanio.com/f/frodo/88a62f5e0cf9981c910e60f4421c3e66aac2c9bc/pics/vendors/bilibili.png"
-      ],
-      "year": "2025"
-    },
-    "tags": [
-      "科幻"
-    ],
-    "vote_count": 0,
-    "media_type": "movie"
-  },
-  {
-    "charts": [],
-    "comment": "",
-    "create_time": "2025-08-31 17:07:48",
-    "id": 4629991204,
-    "is_editable": false,
-    "is_private": false,
-    "platforms": [],
-    "rating": {
-      "count": 1,
-      "max": 5,
-      "star_count": 3,
-      "value": 3
-    },
-    "sharing_text": "我的评分：★★★ https://www.douban.com/doubanapp/dispatch/movie/36781856 来自@豆瓣App",
-    "sharing_url": "https://www.douban.com/doubanapp/dispatch?uri=/subject/36781856/interest/4629991204",
-    "status": "done",
-    "subject": {
-      "actors": [
-        {
-          "name": "赵文卓"
-        },
-        {
-          "name": "赵子琪"
-        },
-        {
-          "name": "李京沐"
-        },
-        {
-          "name": "罗浩铭"
-        }
-      ],
-      "album_no_interact": false,
-      "article_intros": [],
-      "card_subtitle": "2025 / 中国大陆 / 动作 犯罪 / 马楚成 / 赵文卓 赵子琪",
-      "color_scheme": {
-        "_base_color": [
-          0.07812500000000001,
-          0.16243654822335024,
-          0.7725490196078432
-        ],
-        "_avg_color": [
-          0.9666666666666668,
-          0.12499999999999992,
-          0.3137254901960784
-        ],
-        "primary_color_light": "726860",
-        "primary_color_dark": "4c4540",
-        "secondary_color": "f9f7f4",
-        "is_dark": true
-      },
-      "controversy_reason": "",
-      "cover_url": "https://dou.img.lithub.cc/movie/36781856.jpg",
-      "directors": [
-        {
-          "name": "马楚成"
-        }
-      ],
-      "genres": [
-        "动作",
-        "犯罪"
-      ],
-      "has_linewatch": true,
-      "honor_infos": [],
-      "id": "36781856",
-      "is_released": true,
-      "is_show": false,
-      "null_rating_reason": "",
-      "pic": {
-        "large": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2924400237.jpg",
-        "normal": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2924400237.jpg"
-      },
-      "pubdate": [
-        "2025-08-21(中国大陆网络)"
-      ],
-      "rating": {
-        "count": 1601,
-        "max": 10,
-        "star_count": 2.5,
-        "value": 4.7
-      },
-      "release_date": null,
-      "sharing_url": "https://www.douban.com/doubanapp/dispatch/movie/36781856",
-      "subtype": "movie",
-      "title": "生死危机",
-      "type": "movie",
-      "uri": "douban://douban.com/movie/36781856",
-      "url": "https://movie.douban.com/subject/36781856/",
-      "vendor_desc": "",
-      "vendor_icons": [
+        "https://img9.doubanio.com/f/frodo/88a62f5e0cf9981c910e60f4421c3e66aac2c9bc/pics/vendors/bilibili.png",
         "https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png"
       ],
       "year": "2025"
     },
     "tags": [
-      "动作"
+      "科幻"
     ],
     "vote_count": 0,
     "media_type": "movie"
@@ -3395,7 +3029,7 @@
         "2025-06-13(美国/中国大陆)"
       ],
       "rating": {
-        "count": 188304,
+        "count": 188372,
         "max": 10,
         "star_count": 4,
         "value": 8.3
@@ -3586,7 +3220,7 @@
         "2025-01-29(中国大陆)"
       ],
       "rating": {
-        "count": 423376,
+        "count": 423400,
         "max": 10,
         "star_count": 3,
         "value": 5.7
@@ -3605,131 +3239,6 @@
     "tags": [
       "动作",
       "玄幻"
-    ],
-    "vote_count": 0,
-    "media_type": "movie"
-  },
-  {
-    "charts": [],
-    "comment": "",
-    "create_time": "2025-08-21 21:21:20",
-    "id": 4621456584,
-    "is_editable": false,
-    "is_private": false,
-    "platforms": [],
-    "rating": {
-      "count": 1,
-      "max": 5,
-      "star_count": 3,
-      "value": 3
-    },
-    "sharing_text": "我的评分：★★★ https://www.douban.com/doubanapp/dispatch/movie/35555003 来自@豆瓣App",
-    "sharing_url": "https://www.douban.com/doubanapp/dispatch?uri=/subject/35555003/interest/4621456584",
-    "status": "done",
-    "subject": {
-      "actors": [
-        {
-          "name": "夏洛特·柯克"
-        },
-        {
-          "name": "乔纳森·霍华德"
-        },
-        {
-          "name": "吉米·巴姆博"
-        },
-        {
-          "name": "Kibong Tanji"
-        },
-        {
-          "name": "里昂·奥肯登"
-        },
-        {
-          "name": "马克·斯特潘"
-        },
-        {
-          "name": "Hadi Khanjanpour"
-        },
-        {
-          "name": "Troy Alexander"
-        },
-        {
-          "name": "哈里·陶乐西"
-        },
-        {
-          "name": "Mark Arends"
-        },
-        {
-          "name": "Alex Morgan"
-        },
-        {
-          "name": "亚当·邦德"
-        },
-        {
-          "name": "Sarah Lambie"
-        }
-      ],
-      "album_no_interact": false,
-      "article_intros": [],
-      "card_subtitle": "2022 / 英国 / 动作 恐怖 / 尼尔·马歇尔 / 夏洛特·柯克 乔纳森·霍华德",
-      "color_scheme": {
-        "_base_color": [
-          0.4583333333333333,
-          0.47058823529411764,
-          0.06666666666666667
-        ],
-        "_avg_color": [
-          0.4583333333333333,
-          0.4102564102564103,
-          0.15294117647058825
-        ],
-        "primary_color_light": "3c7265",
-        "primary_color_dark": "284c43",
-        "secondary_color": "f4f9f8",
-        "is_dark": true
-      },
-      "controversy_reason": "",
-      "cover_url": "https://dou.img.lithub.cc/movie/35555003.jpg",
-      "directors": [
-        {
-          "name": "尼尔·马歇尔"
-        }
-      ],
-      "genres": [
-        "动作",
-        "恐怖"
-      ],
-      "has_linewatch": false,
-      "honor_infos": [],
-      "id": "35555003",
-      "is_released": true,
-      "is_show": false,
-      "null_rating_reason": "",
-      "pic": {
-        "large": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2881553364.jpg",
-        "normal": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2881553364.jpg"
-      },
-      "pubdate": [
-        "2022-10-07(锡切斯国际奇幻电影节)"
-      ],
-      "rating": {
-        "count": 2285,
-        "max": 10,
-        "star_count": 2.5,
-        "value": 4.6
-      },
-      "release_date": null,
-      "sharing_url": "https://www.douban.com/doubanapp/dispatch/movie/35555003",
-      "subtype": "movie",
-      "title": "巢穴",
-      "type": "movie",
-      "uri": "douban://douban.com/movie/35555003",
-      "url": "https://movie.douban.com/subject/35555003/",
-      "vendor_desc": "",
-      "vendor_icons": [],
-      "year": "2022"
-    },
-    "tags": [
-      "恐怖"
     ],
     "vote_count": 0,
     "media_type": "movie"
@@ -3869,7 +3378,7 @@
         "2025-06-06(美国网络)"
       ],
       "rating": {
-        "count": 27466,
+        "count": 27481,
         "max": 10,
         "star_count": 4,
         "value": 7.7
@@ -4071,7 +3580,7 @@
         "2025-03-07(中国大陆)"
       ],
       "rating": {
-        "count": 105460,
+        "count": 105489,
         "max": 10,
         "star_count": 3.5,
         "value": 6.6
@@ -4222,7 +3731,7 @@
         "2025-06-18(中国台湾)"
       ],
       "rating": {
-        "count": 36616,
+        "count": 36622,
         "max": 10,
         "star_count": 3,
         "value": 5.6
@@ -4369,7 +3878,7 @@
         "2025-06-27(美国)"
       ],
       "rating": {
-        "count": 23550,
+        "count": 23557,
         "max": 10,
         "star_count": 3.5,
         "value": 6.6
@@ -4383,9 +3892,9 @@
       "url": "https://movie.douban.com/subject/36217796/",
       "vendor_desc": "",
       "vendor_icons": [
+        "https://img3.doubanio.com/f/frodo/6fa5caade3ca480ccd95f455ee4d195ee342eb90/pics/vendors/youku.png",
         "https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png",
-        "https://img9.doubanio.com/f/frodo/88a62f5e0cf9981c910e60f4421c3e66aac2c9bc/pics/vendors/bilibili.png",
-        "https://img3.doubanio.com/f/frodo/6fa5caade3ca480ccd95f455ee4d195ee342eb90/pics/vendors/youku.png"
+        "https://img9.doubanio.com/f/frodo/88a62f5e0cf9981c910e60f4421c3e66aac2c9bc/pics/vendors/bilibili.png"
       ],
       "year": "2025"
     },
@@ -4528,7 +4037,7 @@
         "2025-04-11(中国大陆)"
       ],
       "rating": {
-        "count": 15874,
+        "count": 15876,
         "max": 10,
         "star_count": 3,
         "value": 5.9
@@ -4544,119 +4053,12 @@
       "vendor_icons": [
         "https://img9.doubanio.com/f/frodo/fbc90f355fc45d5d2056e0d88c697f9414b56b44/pics/vendors/tencent.png",
         "https://img3.doubanio.com/f/frodo/6fa5caade3ca480ccd95f455ee4d195ee342eb90/pics/vendors/youku.png",
-        "https://img9.doubanio.com/f/frodo/88a62f5e0cf9981c910e60f4421c3e66aac2c9bc/pics/vendors/bilibili.png"
-      ],
-      "year": "2025"
-    },
-    "tags": [
-      "悬疑"
-    ],
-    "vote_count": 0,
-    "media_type": "movie"
-  },
-  {
-    "charts": [],
-    "comment": "",
-    "create_time": "2025-05-01 23:05:06",
-    "id": 4521051594,
-    "is_editable": false,
-    "is_private": false,
-    "platforms": [],
-    "rating": {
-      "count": 1,
-      "max": 5,
-      "star_count": 3,
-      "value": 3
-    },
-    "sharing_text": "我的评分：★★★ https://www.douban.com/doubanapp/dispatch/movie/37333237 来自@豆瓣App",
-    "sharing_url": "https://www.douban.com/doubanapp/dispatch?uri=/subject/37333237/interest/4521051594",
-    "status": "done",
-    "subject": {
-      "actors": [
-        {
-          "name": "王辉"
-        },
-        {
-          "name": "李恰"
-        },
-        {
-          "name": "许东哲"
-        },
-        {
-          "name": "戚彩"
-        },
-        {
-          "name": "李博"
-        }
-      ],
-      "album_no_interact": false,
-      "article_intros": [],
-      "card_subtitle": "2025 / 中国大陆 / 动作 武侠 / 薛文华 晁巍 / 王辉 李恰",
-      "color_scheme": {
-        "_base_color": [
-          0.9861111111111112,
-          0.3582089552238806,
-          0.2627450980392157
-        ],
-        "_avg_color": [
-          0.9920634920634921,
-          0.20388349514563103,
-          0.403921568627451
-        ],
-        "primary_color_light": "72494d",
-        "primary_color_dark": "4c3133",
-        "secondary_color": "f9f4f5",
-        "is_dark": true
-      },
-      "controversy_reason": "",
-      "cover_url": "https://dou.img.lithub.cc/movie/37333237.jpg",
-      "directors": [
-        {
-          "name": "薛文华"
-        },
-        {
-          "name": "晁巍"
-        }
-      ],
-      "genres": [
-        "动作",
-        "武侠"
-      ],
-      "has_linewatch": true,
-      "honor_infos": [],
-      "id": "37333237",
-      "is_released": true,
-      "is_show": false,
-      "null_rating_reason": "暂无评分",
-      "pic": {
-        "large": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2920914956.jpg",
-        "normal": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2920914956.jpg"
-      },
-      "pubdate": [
-        "2025-04-29(中国大陆网络)"
-      ],
-      "rating": {
-        "count": 0,
-        "max": 10,
-        "star_count": 0,
-        "value": 0
-      },
-      "release_date": null,
-      "sharing_url": "https://www.douban.com/doubanapp/dispatch/movie/37333237",
-      "subtype": "movie",
-      "title": "盲杀",
-      "type": "movie",
-      "uri": "douban://douban.com/movie/37333237",
-      "url": "https://movie.douban.com/subject/37333237/",
-      "vendor_desc": "",
-      "vendor_icons": [
-        "https://img9.doubanio.com/f/frodo/fbc90f355fc45d5d2056e0d88c697f9414b56b44/pics/vendors/tencent.png",
         "https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png"
       ],
       "year": "2025"
     },
     "tags": [
-      "动作"
+      "悬疑"
     ],
     "vote_count": 0,
     "media_type": "movie"
@@ -4899,7 +4301,7 @@
         "2023-09-07(威尼斯电影节)"
       ],
       "rating": {
-        "count": 3779,
+        "count": 3781,
         "max": 10,
         "star_count": 2.5,
         "value": 5.1
@@ -5669,8 +5071,8 @@
       "url": "https://movie.douban.com/subject/36963232/",
       "vendor_desc": "",
       "vendor_icons": [
-        "https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png",
-        "https://img3.doubanio.com/f/frodo/6fa5caade3ca480ccd95f455ee4d195ee342eb90/pics/vendors/youku.png"
+        "https://img3.doubanio.com/f/frodo/6fa5caade3ca480ccd95f455ee4d195ee342eb90/pics/vendors/youku.png",
+        "https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png"
       ],
       "year": "2024"
     },
@@ -5805,7 +5207,7 @@
         "2024-09-27(圣塞巴斯蒂安电影节)"
       ],
       "rating": {
-        "count": 31818,
+        "count": 31828,
         "max": 10,
         "star_count": 3,
         "value": 5.6
@@ -5823,106 +5225,6 @@
     },
     "tags": [
       "恐怖"
-    ],
-    "vote_count": 0,
-    "media_type": "movie"
-  },
-  {
-    "charts": [],
-    "comment": "",
-    "create_time": "2024-09-28 17:05:31",
-    "id": 4311268736,
-    "is_editable": false,
-    "is_private": false,
-    "platforms": [],
-    "rating": {
-      "count": 1,
-      "max": 5,
-      "star_count": 4,
-      "value": 4
-    },
-    "sharing_text": "我的评分：★★★★ https://www.douban.com/doubanapp/dispatch/movie/36680379 来自@豆瓣App",
-    "sharing_url": "https://www.douban.com/doubanapp/dispatch?uri=/subject/36680379/interest/4311268736",
-    "status": "done",
-    "subject": {
-      "actors": [
-        {
-          "name": "尚格·云顿"
-        },
-        {
-          "name": "安德烈·莱纳"
-        },
-        {
-          "name": "梅瑞迪思·米克尔森"
-        },
-        {
-          "name": "塔利亚·亚瑟拉夫"
-        },
-        {
-          "name": "彼得·斯特曼"
-        }
-      ],
-      "album_no_interact": false,
-      "article_intros": [],
-      "card_subtitle": "2024 / 意大利 / 动作 / 瓦列·米利夫 / 尚格·云顿 安德烈·莱纳",
-      "color_scheme": {
-        "_base_color": [
-          0.027777777777777773,
-          0.20338983050847456,
-          0.9254901960784314
-        ],
-        "_avg_color": [
-          0.01428571428571431,
-          0.25179856115107907,
-          0.5450980392156862
-        ],
-        "primary_color_light": "a58984",
-        "primary_color_dark": "7f6965",
-        "secondary_color": "f9f5f4",
-        "is_dark": true
-      },
-      "controversy_reason": "",
-      "cover_url": "https://dou.img.lithub.cc/movie/36680379.jpg",
-      "directors": [
-        {
-          "name": "瓦列·米利夫"
-        }
-      ],
-      "genres": [
-        "动作"
-      ],
-      "has_linewatch": false,
-      "honor_infos": [],
-      "id": "36680379",
-      "is_released": true,
-      "is_show": false,
-      "null_rating_reason": "",
-      "pic": {
-        "large": "https://img2.doubanio.com/view/photo/m_ratio_poster/public/p2913370821.jpg",
-        "normal": "https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2913370821.jpg"
-      },
-      "pubdate": [
-        "2024-09-24(美国)"
-      ],
-      "rating": {
-        "count": 409,
-        "max": 10,
-        "star_count": 2,
-        "value": 4.4
-      },
-      "release_date": null,
-      "sharing_url": "https://www.douban.com/doubanapp/dispatch/movie/36680379",
-      "subtype": "movie",
-      "title": "赶尽杀绝2",
-      "type": "movie",
-      "uri": "douban://douban.com/movie/36680379",
-      "url": "https://movie.douban.com/subject/36680379/",
-      "vendor_desc": "",
-      "vendor_icons": [],
-      "year": "2024"
-    },
-    "tags": [
-      "动作"
     ],
     "vote_count": 0,
     "media_type": "movie"
@@ -6006,7 +5308,7 @@
         "2024-04-10(印度尼西亚)"
       ],
       "rating": {
-        "count": 1593,
+        "count": 1595,
         "max": 10,
         "star_count": 2.5,
         "value": 5.2
@@ -6159,7 +5461,7 @@
         "2024-09-06(美国网络)"
       ],
       "rating": {
-        "count": 8988,
+        "count": 8992,
         "max": 10,
         "star_count": 3,
         "value": 6.4
@@ -6299,7 +5601,7 @@
         "2024-08-30(美国)"
       ],
       "rating": {
-        "count": 2256,
+        "count": 2257,
         "max": 10,
         "star_count": 2.5,
         "value": 5.4
@@ -6785,7 +6087,7 @@
         "2024-08-16(美国/中国大陆)"
       ],
       "rating": {
-        "count": 395665,
+        "count": 395748,
         "max": 10,
         "star_count": 3.5,
         "value": 7.4
@@ -6900,7 +6202,7 @@
         "2024-03-08(西南偏南电影节)"
       ],
       "rating": {
-        "count": 15739,
+        "count": 15743,
         "max": 10,
         "star_count": 3,
         "value": 6.3
@@ -6918,107 +6220,6 @@
     },
     "tags": [
       "恐怖"
-    ],
-    "vote_count": 0,
-    "media_type": "movie"
-  },
-  {
-    "charts": [],
-    "comment": "",
-    "create_time": "2024-08-17 23:15:14",
-    "id": 4275165416,
-    "is_editable": false,
-    "is_private": false,
-    "platforms": [],
-    "rating": {
-      "count": 1,
-      "max": 5,
-      "star_count": 3,
-      "value": 3
-    },
-    "sharing_text": "我的评分：★★★ https://www.douban.com/doubanapp/dispatch/movie/36237027 来自@豆瓣App",
-    "sharing_url": "https://www.douban.com/doubanapp/dispatch?uri=/subject/36237027/interest/4275165416",
-    "status": "done",
-    "subject": {
-      "actors": [
-        {
-          "name": "欧嘉·柯瑞兰寇"
-        },
-        {
-          "name": "亚历克斯·帕蒂弗"
-        },
-        {
-          "name": "艾伦·艾克哈特"
-        },
-        {
-          "name": "拉埃蒂茨亚·伊杜"
-        },
-        {
-          "name": "丹尼尔·伯哈特"
-        }
-      ],
-      "album_no_interact": false,
-      "article_intros": [],
-      "card_subtitle": "2024 / 美国 / 动作 犯罪 / 杰西·约翰逊 / 欧嘉·柯瑞兰寇 亚历克斯·帕蒂弗",
-      "color_scheme": {
-        "_base_color": [
-          0.013888888888889209,
-          0.050209205020920564,
-          0.9372549019607843
-        ],
-        "_avg_color": [
-          0.9411764705882353,
-          0.12781954887218053,
-          0.5215686274509804
-        ],
-        "primary_color_light": "a59e9d",
-        "primary_color_dark": "7f7979",
-        "secondary_color": "f9f5f4",
-        "is_dark": true
-      },
-      "controversy_reason": "",
-      "cover_url": "https://dou.img.lithub.cc/movie/36237027.jpg",
-      "directors": [
-        {
-          "name": "杰西·约翰逊"
-        }
-      ],
-      "genres": [
-        "动作",
-        "犯罪"
-      ],
-      "has_linewatch": false,
-      "honor_infos": [],
-      "id": "36237027",
-      "is_released": true,
-      "is_show": false,
-      "null_rating_reason": "",
-      "pic": {
-        "large": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2899540120.jpg",
-        "normal": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2899540120.jpg"
-      },
-      "pubdate": [
-        "2024-04-08(意大利)"
-      ],
-      "rating": {
-        "count": 321,
-        "max": 10,
-        "star_count": 2.5,
-        "value": 4.6
-      },
-      "release_date": null,
-      "sharing_url": "https://www.douban.com/doubanapp/dispatch/movie/36237027",
-      "subtype": "movie",
-      "title": "复仇长官",
-      "type": "movie",
-      "uri": "douban://douban.com/movie/36237027",
-      "url": "https://movie.douban.com/subject/36237027/",
-      "vendor_desc": "",
-      "vendor_icons": [],
-      "year": "2024"
-    },
-    "tags": [
-      "悬疑"
     ],
     "vote_count": 0,
     "media_type": "movie"
@@ -7154,7 +6355,7 @@
         "2024-06-28(美国/中国大陆)"
       ],
       "rating": {
-        "count": 69612,
+        "count": 69620,
         "max": 10,
         "star_count": 2.5,
         "value": 5.4
@@ -7169,8 +6370,8 @@
       "vendor_desc": "",
       "vendor_icons": [
         "https://img9.doubanio.com/f/frodo/fbc90f355fc45d5d2056e0d88c697f9414b56b44/pics/vendors/tencent.png",
-        "https://img3.doubanio.com/f/frodo/6fa5caade3ca480ccd95f455ee4d195ee342eb90/pics/vendors/youku.png",
-        "https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png"
+        "https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png",
+        "https://img3.doubanio.com/f/frodo/6fa5caade3ca480ccd95f455ee4d195ee342eb90/pics/vendors/youku.png"
       ],
       "year": "2024"
     },
@@ -7309,7 +6510,7 @@
         "2023-09-23(美国奇幻影展)"
       ],
       "rating": {
-        "count": 8966,
+        "count": 8971,
         "max": 10,
         "star_count": 3.5,
         "value": 6.8
@@ -7323,8 +6524,8 @@
       "url": "https://movie.douban.com/subject/36160576/",
       "vendor_desc": "",
       "vendor_icons": [
-        "https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png",
-        "https://img9.doubanio.com/f/frodo/88a62f5e0cf9981c910e60f4421c3e66aac2c9bc/pics/vendors/bilibili.png"
+        "https://img9.doubanio.com/f/frodo/88a62f5e0cf9981c910e60f4421c3e66aac2c9bc/pics/vendors/bilibili.png",
+        "https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png"
       ],
       "year": "2023"
     },
@@ -7463,7 +6664,7 @@
         "2024-06-07(中国大陆)"
       ],
       "rating": {
-        "count": 159609,
+        "count": 159645,
         "max": 10,
         "star_count": 3.5,
         "value": 7.4
@@ -7478,145 +6679,8 @@
       "vendor_desc": "",
       "vendor_icons": [
         "https://img9.doubanio.com/f/frodo/fbc90f355fc45d5d2056e0d88c697f9414b56b44/pics/vendors/tencent.png",
-        "https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png",
-        "https://img3.doubanio.com/f/frodo/6fa5caade3ca480ccd95f455ee4d195ee342eb90/pics/vendors/youku.png"
-      ],
-      "year": "2024"
-    },
-    "tags": [
-      "动作"
-    ],
-    "vote_count": 0,
-    "media_type": "movie"
-  },
-  {
-    "charts": [],
-    "comment": "强拆……",
-    "create_time": "2024-06-22 21:47:03",
-    "id": 4222534672,
-    "is_editable": false,
-    "is_private": false,
-    "platforms": [],
-    "rating": {
-      "count": 1,
-      "max": 5,
-      "star_count": 4,
-      "value": 4
-    },
-    "sharing_text": "我的评分：★★★★ 强拆…… https://www.douban.com/doubanapp/dispatch/movie/30365461 来自@豆瓣App",
-    "sharing_url": "https://www.douban.com/doubanapp/dispatch?uri=/subject/30365461/interest/4222534672",
-    "status": "done",
-    "subject": {
-      "actors": [
-        {
-          "name": "戴夫·帕特尔"
-        },
-        {
-          "name": "沙尔托·科普雷"
-        },
-        {
-          "name": "索比塔·杜里帕拉"
-        },
-        {
-          "name": "维品·沙尔马"
-        },
-        {
-          "name": "西卡德尔·基尔"
-        },
-        {
-          "name": "布拉汉姆·沙卜"
-        },
-        {
-          "name": "阿迪提·卡尔昆特"
-        },
-        {
-          "name": "皮托巴什"
-        },
-        {
-          "name": "约瑟夫·J·U·泰勒"
-        },
-        {
-          "name": "纳吉什·邦斯"
-        },
-        {
-          "name": "吉诺·阿坎昆居·萨缪尔"
-        },
-        {
-          "name": "达扬库·兹亚纳"
-        },
-        {
-          "name": "列娃·马谢林"
-        },
-        {
-          "name": "佩汉·阿卜杜勒"
-        },
-        {
-          "name": "阿隆娜·维基达内茨"
-        },
-        {
-          "name": "法哈德·斯科尔"
-        }
-      ],
-      "album_no_interact": false,
-      "article_intros": [],
-      "card_subtitle": "2024 / 美国 加拿大 新加坡 印度 / 动作 惊悚 / 戴夫·帕特尔 / 戴夫·帕特尔 沙尔托·科普雷",
-      "color_scheme": {
-        "_base_color": [
-          0.9910714285714286,
-          0.8704663212435233,
-          0.7568627450980392
-        ],
-        "_avg_color": [
-          0.9583333333333333,
-          0.6753246753246753,
-          0.30196078431372547
-        ],
-        "primary_color_light": "720e14",
-        "primary_color_dark": "4c090d",
-        "secondary_color": "f9f4f5",
-        "is_dark": true
-      },
-      "controversy_reason": "",
-      "cover_url": "https://dou.img.lithub.cc/movie/30365461.jpg",
-      "directors": [
-        {
-          "name": "戴夫·帕特尔"
-        }
-      ],
-      "genres": [
-        "动作",
-        "惊悚"
-      ],
-      "has_linewatch": true,
-      "honor_infos": [],
-      "id": "30365461",
-      "is_released": true,
-      "is_show": false,
-      "null_rating_reason": "",
-      "pic": {
-        "large": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2905907073.jpg",
-        "normal": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2905907073.jpg"
-      },
-      "pubdate": [
-        "2024-03-11(西南偏南电影节)"
-      ],
-      "rating": {
-        "count": 5960,
-        "max": 10,
-        "star_count": 3,
-        "value": 5.9
-      },
-      "release_date": null,
-      "sharing_url": "https://www.douban.com/doubanapp/dispatch/movie/30365461",
-      "subtype": "movie",
-      "title": "怒火战猴",
-      "type": "movie",
-      "uri": "douban://douban.com/movie/30365461",
-      "url": "https://movie.douban.com/subject/30365461/",
-      "vendor_desc": "",
-      "vendor_icons": [
-        "https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png",
-        "https://img9.doubanio.com/f/frodo/88a62f5e0cf9981c910e60f4421c3e66aac2c9bc/pics/vendors/bilibili.png"
+        "https://img3.doubanio.com/f/frodo/6fa5caade3ca480ccd95f455ee4d195ee342eb90/pics/vendors/youku.png",
+        "https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png"
       ],
       "year": "2024"
     },
@@ -7775,223 +6839,6 @@
   },
   {
     "charts": [],
-    "comment": "",
-    "create_time": "2024-06-09 19:52:49",
-    "id": 4211220536,
-    "is_editable": false,
-    "is_private": false,
-    "platforms": [],
-    "rating": {
-      "count": 1,
-      "max": 5,
-      "star_count": 4,
-      "value": 4
-    },
-    "sharing_text": "我的评分：★★★★ https://www.douban.com/doubanapp/dispatch/movie/36212085 来自@豆瓣App",
-    "sharing_url": "https://www.douban.com/doubanapp/dispatch?uri=/subject/36212085/interest/4211220536",
-    "status": "done",
-    "subject": {
-      "actors": [
-        {
-          "name": "尚格·云顿"
-        },
-        {
-          "name": "埃里克·罗伯茨"
-        },
-        {
-          "name": "克里斯塔娜·洛肯"
-        },
-        {
-          "name": "罗芙洛"
-        }
-      ],
-      "album_no_interact": false,
-      "article_intros": [],
-      "card_subtitle": "2024 / 美国 / 动作 惊悚 / 詹姆斯·库伦·布雷萨克 / 尚格·云顿 埃里克·罗伯茨",
-      "color_scheme": {
-        "_base_color": [
-          0.09583333333333334,
-          0.36529680365296807,
-          0.8588235294117647
-        ],
-        "_avg_color": [
-          0.14942528735632182,
-          0.3493975903614458,
-          0.3254901960784314
-        ],
-        "primary_color_light": "726048",
-        "primary_color_dark": "4c4030",
-        "secondary_color": "f9f7f4",
-        "is_dark": true
-      },
-      "controversy_reason": "",
-      "cover_url": "https://dou.img.lithub.cc/movie/36212085.jpg",
-      "directors": [
-        {
-          "name": "詹姆斯·库伦·布雷萨克"
-        }
-      ],
-      "genres": [
-        "动作",
-        "惊悚"
-      ],
-      "has_linewatch": false,
-      "honor_infos": [],
-      "id": "36212085",
-      "is_released": true,
-      "is_show": false,
-      "null_rating_reason": "",
-      "pic": {
-        "large": "https://img2.doubanio.com/view/photo/m_ratio_poster/public/p2906121401.jpg",
-        "normal": "https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2906121401.jpg"
-      },
-      "pubdate": [
-        "2024-05-21(美国)"
-      ],
-      "rating": {
-        "count": 315,
-        "max": 10,
-        "star_count": 2,
-        "value": 3.8
-      },
-      "release_date": null,
-      "sharing_url": "https://www.douban.com/doubanapp/dispatch/movie/36212085",
-      "subtype": "movie",
-      "title": "暗影守卫",
-      "type": "movie",
-      "uri": "douban://douban.com/movie/36212085",
-      "url": "https://movie.douban.com/subject/36212085/",
-      "vendor_desc": "",
-      "vendor_icons": [],
-      "year": "2024"
-    },
-    "tags": [
-      "动作"
-    ],
-    "vote_count": 0,
-    "media_type": "movie"
-  },
-  {
-    "charts": [],
-    "comment": "拉钩上吊，一百年不许变，谁变谁是汪",
-    "create_time": "2024-06-09 19:50:46",
-    "id": 4211218738,
-    "is_editable": false,
-    "is_private": false,
-    "platforms": [],
-    "rating": {
-      "count": 1,
-      "max": 5,
-      "star_count": 4,
-      "value": 4
-    },
-    "sharing_text": "我的评分：★★★★ 拉钩上吊，一百年不许变，谁变谁是汪 https://www.douban.com/doubanapp/dispatch/movie/34436818 来自@豆瓣App",
-    "sharing_url": "https://www.douban.com/doubanapp/dispatch?uri=/subject/34436818/interest/4211218738",
-    "status": "done",
-    "subject": {
-      "actors": [
-        {
-          "name": "郭富城"
-        },
-        {
-          "name": "蓝盈莹"
-        },
-        {
-          "name": "王大陆"
-        },
-        {
-          "name": "黄龄"
-        },
-        {
-          "name": "戴军"
-        },
-        {
-          "name": "毛衍七"
-        },
-        {
-          "name": "孙越"
-        },
-        {
-          "name": "范湉湉"
-        },
-        {
-          "name": "肖骁"
-        },
-        {
-          "name": "常海波"
-        }
-      ],
-      "album_no_interact": false,
-      "article_intros": [],
-      "card_subtitle": "2024 / 中国大陆 / 家庭 儿童 奇幻 / 陆可 / 郭富城 蓝盈莹",
-      "color_scheme": {
-        "_base_color": [
-          0.08823529411764706,
-          0.6204379562043796,
-          0.5372549019607843
-        ],
-        "_avg_color": [
-          0.08695652173913042,
-          0.5307692307692307,
-          0.5098039215686274
-        ],
-        "primary_color_light": "a5753e",
-        "primary_color_dark": "7f5a30",
-        "secondary_color": "f9f7f4",
-        "is_dark": true
-      },
-      "controversy_reason": "",
-      "cover_url": "https://dou.img.lithub.cc/movie/34436818.jpg",
-      "directors": [
-        {
-          "name": "陆可"
-        }
-      ],
-      "genres": [
-        "家庭",
-        "儿童",
-        "奇幻"
-      ],
-      "has_linewatch": true,
-      "honor_infos": [],
-      "id": "34436818",
-      "is_released": true,
-      "is_show": false,
-      "null_rating_reason": "",
-      "pic": {
-        "large": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2906613745.jpg",
-        "normal": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2906613745.jpg"
-      },
-      "pubdate": [
-        "2024-04-12(中国大陆)"
-      ],
-      "rating": {
-        "count": 4197,
-        "max": 10,
-        "star_count": 2.5,
-        "value": 4.5
-      },
-      "release_date": null,
-      "sharing_url": "https://www.douban.com/doubanapp/dispatch/movie/34436818",
-      "subtype": "movie",
-      "title": "来自汪星的你",
-      "type": "movie",
-      "uri": "douban://douban.com/movie/34436818",
-      "url": "https://movie.douban.com/subject/34436818/",
-      "vendor_desc": "",
-      "vendor_icons": [
-        "https://img9.doubanio.com/f/frodo/fbc90f355fc45d5d2056e0d88c697f9414b56b44/pics/vendors/tencent.png",
-        "https://img3.doubanio.com/f/frodo/6fa5caade3ca480ccd95f455ee4d195ee342eb90/pics/vendors/youku.png",
-        "https://img2.doubanio.com/f/frodo/8e1b7f8b48804cf759fc411e75d62c5ffd4f8f42/pics/vendors/migu_video.png"
-      ],
-      "year": "2024"
-    },
-    "tags": [],
-    "vote_count": 0,
-    "media_type": "movie"
-  },
-  {
-    "charts": [],
     "comment": "悬疑",
     "create_time": "2024-06-08 18:45:10",
     "id": 4210153593,
@@ -8072,7 +6919,7 @@
         "2024-03-22(美国)"
       ],
       "rating": {
-        "count": 1928,
+        "count": 1929,
         "max": 10,
         "star_count": 3,
         "value": 6
@@ -8087,141 +6934,13 @@
       "vendor_desc": "",
       "vendor_icons": [
         "https://img9.doubanio.com/f/frodo/fbc90f355fc45d5d2056e0d88c697f9414b56b44/pics/vendors/tencent.png",
-        "https://img2.doubanio.com/f/frodo/8e1b7f8b48804cf759fc411e75d62c5ffd4f8f42/pics/vendors/migu_video.png",
-        "https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png"
+        "https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png",
+        "https://img3.doubanio.com/f/frodo/6fa5caade3ca480ccd95f455ee4d195ee342eb90/pics/vendors/youku.png"
       ],
       "year": "2024"
     },
     "tags": [
       "悬疑"
-    ],
-    "vote_count": 0,
-    "media_type": "movie"
-  },
-  {
-    "charts": [],
-    "comment": "",
-    "create_time": "2024-06-02 10:21:08",
-    "id": 4204732642,
-    "is_editable": false,
-    "is_private": false,
-    "platforms": [],
-    "rating": {
-      "count": 1,
-      "max": 5,
-      "star_count": 4,
-      "value": 4
-    },
-    "sharing_text": "我的评分：★★★★ https://www.douban.com/doubanapp/dispatch/movie/35636432 来自@豆瓣App",
-    "sharing_url": "https://www.douban.com/doubanapp/dispatch?uri=/subject/35636432/interest/4204732642",
-    "status": "done",
-    "subject": {
-      "actors": [
-        {
-          "name": "斯蒂芬·多尔夫"
-        },
-        {
-          "name": "弗兰克·格里罗"
-        },
-        {
-          "name": "玛莉·艾格洛蒲露丝"
-        },
-        {
-          "name": "凯文·格雷维奥斯"
-        },
-        {
-          "name": "山农·库克"
-        },
-        {
-          "name": "乔治·圣皮埃尔"
-        },
-        {
-          "name": "Amy Groening"
-        },
-        {
-          "name": "阿兰·莫西"
-        },
-        {
-          "name": "Gianni Capaldi"
-        },
-        {
-          "name": "Ryan Tarran"
-        },
-        {
-          "name": "Romy Peniche"
-        },
-        {
-          "name": "泰勒·威廉姆斯"
-        },
-        {
-          "name": "Sam Yunussov"
-        },
-        {
-          "name": "Zoe Worn"
-        }
-      ],
-      "album_no_interact": false,
-      "article_intros": [],
-      "card_subtitle": "2023 / 美国 加拿大 / 动作 惊悚 / 凯文·格雷维奥斯 / 斯蒂芬·多尔夫 弗兰克·格里罗",
-      "color_scheme": {
-        "_base_color": [
-          0.7286821705426356,
-          0.7543859649122807,
-          0.2235294117647059
-        ],
-        "_avg_color": [
-          0.7363636363636363,
-          0.5045871559633027,
-          0.42745098039215684
-        ],
-        "primary_color_light": "3c1c72",
-        "primary_color_dark": "28124c",
-        "secondary_color": "f6f4f9",
-        "is_dark": true
-      },
-      "controversy_reason": "",
-      "cover_url": "https://dou.img.lithub.cc/movie/35636432.jpg",
-      "directors": [
-        {
-          "name": "凯文·格雷维奥斯"
-        }
-      ],
-      "genres": [
-        "动作",
-        "惊悚"
-      ],
-      "has_linewatch": false,
-      "honor_infos": [],
-      "id": "35636432",
-      "is_released": true,
-      "is_show": false,
-      "null_rating_reason": "",
-      "pic": {
-        "large": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2897999200.jpg",
-        "normal": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2897999200.jpg"
-      },
-      "pubdate": [
-        "2023-08-31(俄罗斯)"
-      ],
-      "rating": {
-        "count": 475,
-        "max": 10,
-        "star_count": 2.5,
-        "value": 4.7
-      },
-      "release_date": null,
-      "sharing_url": "https://www.douban.com/doubanapp/dispatch/movie/35636432",
-      "subtype": "movie",
-      "title": "杀手之王",
-      "type": "movie",
-      "uri": "douban://douban.com/movie/35636432",
-      "url": "https://movie.douban.com/subject/35636432/",
-      "vendor_desc": "",
-      "vendor_icons": [],
-      "year": "2023"
-    },
-    "tags": [
-      "动作"
     ],
     "vote_count": 0,
     "media_type": "movie"
@@ -8390,8 +7109,8 @@
       "vendor_desc": "",
       "vendor_icons": [
         "https://img9.doubanio.com/f/frodo/fbc90f355fc45d5d2056e0d88c697f9414b56b44/pics/vendors/tencent.png",
-        "https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png",
-        "https://img3.doubanio.com/f/frodo/6fa5caade3ca480ccd95f455ee4d195ee342eb90/pics/vendors/youku.png"
+        "https://img3.doubanio.com/f/frodo/6fa5caade3ca480ccd95f455ee4d195ee342eb90/pics/vendors/youku.png",
+        "https://img9.doubanio.com/f/frodo/88a62f5e0cf9981c910e60f4421c3e66aac2c9bc/pics/vendors/bilibili.png"
       ],
       "year": "2023"
     },
@@ -8501,164 +7220,6 @@
       "玄幻"
     ],
     "vote_count": 0,
-    "media_type": "movie"
-  },
-  {
-    "charts": [],
-    "comment": "好看的动作武打……",
-    "create_time": "2024-06-02 10:12:16",
-    "id": 4204726543,
-    "is_editable": false,
-    "is_private": false,
-    "platforms": [],
-    "rating": {
-      "count": 1,
-      "max": 5,
-      "star_count": 4,
-      "value": 4
-    },
-    "sharing_text": "我的评分：★★★★ 好看的动作武打…… https://www.douban.com/doubanapp/dispatch/movie/25845297 来自@豆瓣App",
-    "sharing_url": "https://www.douban.com/doubanapp/dispatch?uri=/subject/25845297/interest/4204726543",
-    "status": "done",
-    "subject": {
-      "actors": [
-        {
-          "name": "杰森·斯坦森"
-        },
-        {
-          "name": "50分"
-        },
-        {
-          "name": "梅根·福克斯"
-        },
-        {
-          "name": "杜夫·龙格尔"
-        },
-        {
-          "name": "托尼·贾"
-        },
-        {
-          "name": "伊科·乌艾斯"
-        },
-        {
-          "name": "安迪·加西亚"
-        },
-        {
-          "name": "西尔维斯特·史泰龙"
-        },
-        {
-          "name": "兰迪·库卓"
-        },
-        {
-          "name": "雅各布·西皮奥"
-        },
-        {
-          "name": "丽维·陈"
-        },
-        {
-          "name": "露西·纽曼·威廉姆斯"
-        },
-        {
-          "name": "达伦·诺普"
-        },
-        {
-          "name": "肯尼·巴特拉姆"
-        },
-        {
-          "name": "科迪·麦基"
-        },
-        {
-          "name": "柯基·法尔考"
-        },
-        {
-          "name": "楚朋·昌隆"
-        },
-        {
-          "name": "卡里姆·赛迪"
-        },
-        {
-          "name": "塞缪尔·布莱克"
-        },
-        {
-          "name": "亚当·马斯托"
-        }
-      ],
-      "album_no_interact": false,
-      "article_intros": [],
-      "card_subtitle": "2023 / 美国 / 动作 惊悚 战争 冒险 / 斯科特·沃夫 / 杰森·斯坦森 50分",
-      "color_scheme": {
-        "_base_color": [
-          0.9666666666666667,
-          0.6578947368421053,
-          0.14901960784313725
-        ],
-        "_avg_color": [
-          0.08225108225108226,
-          0.6936936936936937,
-          0.43529411764705883
-        ],
-        "primary_color_light": "722736",
-        "primary_color_dark": "4c1a24",
-        "secondary_color": "f9f4f5",
-        "is_dark": true
-      },
-      "controversy_reason": "",
-      "cover_url": "https://dou.img.lithub.cc/movie/25845297.jpg",
-      "directors": [
-        {
-          "name": "斯科特·沃夫"
-        }
-      ],
-      "genres": [
-        "动作",
-        "惊悚",
-        "战争"
-      ],
-      "has_linewatch": true,
-      "honor_infos": [
-        {
-          "kind": "movie",
-          "rank": 4,
-          "title": "第44届金酸莓奖获奖名单",
-          "uri": "douban://douban.com/subject_collection/ECQE74GKI?type=rank&category=movie&rank_type=award_movie"
-        }
-      ],
-      "id": "25845297",
-      "is_released": true,
-      "is_show": false,
-      "null_rating_reason": "",
-      "pic": {
-        "large": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2897558506.jpg",
-        "normal": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2897558506.jpg"
-      },
-      "pubdate": [
-        "2023-09-15(中国大陆)"
-      ],
-      "rating": {
-        "count": 51061,
-        "max": 10,
-        "star_count": 2.5,
-        "value": 4.8
-      },
-      "release_date": null,
-      "sharing_url": "https://www.douban.com/doubanapp/dispatch/movie/25845297",
-      "subtype": "movie",
-      "title": "敢死队4：最终章",
-      "type": "movie",
-      "uri": "douban://douban.com/movie/25845297",
-      "url": "https://movie.douban.com/subject/25845297/",
-      "vendor_desc": "",
-      "vendor_icons": [
-        "https://img9.doubanio.com/f/frodo/fbc90f355fc45d5d2056e0d88c697f9414b56b44/pics/vendors/tencent.png",
-        "https://img2.doubanio.com/f/frodo/8e1b7f8b48804cf759fc411e75d62c5ffd4f8f42/pics/vendors/migu_video.png",
-        "https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png"
-      ],
-      "year": "2023"
-    },
-    "tags": [
-      "动作"
-    ],
-    "vote_count": 1,
     "media_type": "movie"
   },
   {
@@ -8801,7 +7362,7 @@
         "2021-05-21(中国大陆)"
       ],
       "rating": {
-        "count": 219575,
+        "count": 219586,
         "max": 10,
         "star_count": 2.5,
         "value": 5.1
@@ -8815,9 +7376,9 @@
       "url": "https://movie.douban.com/subject/25728006/",
       "vendor_desc": "",
       "vendor_icons": [
-        "https://img9.doubanio.com/f/frodo/88a62f5e0cf9981c910e60f4421c3e66aac2c9bc/pics/vendors/bilibili.png",
+        "https://img3.doubanio.com/f/frodo/6fa5caade3ca480ccd95f455ee4d195ee342eb90/pics/vendors/youku.png",
         "https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png",
-        "https://img3.doubanio.com/f/frodo/6fa5caade3ca480ccd95f455ee4d195ee342eb90/pics/vendors/youku.png"
+        "https://img9.doubanio.com/f/frodo/88a62f5e0cf9981c910e60f4421c3e66aac2c9bc/pics/vendors/bilibili.png"
       ],
       "year": "2021"
     },
@@ -8942,7 +7503,7 @@
         "2017-04-14(中国大陆)"
       ],
       "rating": {
-        "count": 358421,
+        "count": 358436,
         "max": 10,
         "star_count": 3.5,
         "value": 7
@@ -8957,8 +7518,8 @@
       "vendor_desc": "",
       "vendor_icons": [
         "https://img9.doubanio.com/f/frodo/fbc90f355fc45d5d2056e0d88c697f9414b56b44/pics/vendors/tencent.png",
-        "https://img3.doubanio.com/f/frodo/6fa5caade3ca480ccd95f455ee4d195ee342eb90/pics/vendors/youku.png",
-        "https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png"
+        "https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png",
+        "https://img9.doubanio.com/f/frodo/88a62f5e0cf9981c910e60f4421c3e66aac2c9bc/pics/vendors/bilibili.png"
       ],
       "year": "2017"
     },
@@ -9072,9 +7633,9 @@
       "honor_infos": [
         {
           "kind": "movie",
-          "rank": 13,
-          "title": "美国动作片榜",
-          "uri": "douban://douban.com/subject_collection/ECPMPC7JA?type=rank&category=movie&rank_type=film_genre"
+          "rank": 1,
+          "title": "高分飙车电影榜",
+          "uri": "douban://douban.com/subject_collection/ECCIPLM6Y?type=rank&category=movie&rank_type=film_genre"
         }
       ],
       "id": "23761370",
@@ -9089,7 +7650,7 @@
         "2015-04-12(中国大陆)"
       ],
       "rating": {
-        "count": 516047,
+        "count": 516070,
         "max": 10,
         "star_count": 4,
         "value": 8.4
@@ -9104,8 +7665,8 @@
       "vendor_desc": "",
       "vendor_icons": [
         "https://img9.doubanio.com/f/frodo/fbc90f355fc45d5d2056e0d88c697f9414b56b44/pics/vendors/tencent.png",
-        "https://img3.doubanio.com/f/frodo/6fa5caade3ca480ccd95f455ee4d195ee342eb90/pics/vendors/youku.png",
-        "https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png"
+        "https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png",
+        "https://img3.doubanio.com/f/frodo/6fa5caade3ca480ccd95f455ee4d195ee342eb90/pics/vendors/youku.png"
       ],
       "year": "2015"
     },
@@ -9224,7 +7785,7 @@
         "2013-07-26(中国大陆)"
       ],
       "rating": {
-        "count": 286595,
+        "count": 286608,
         "max": 10,
         "star_count": 4,
         "value": 7.9
@@ -9377,7 +7938,7 @@
         "2011-05-12(中国大陆)"
       ],
       "rating": {
-        "count": 399504,
+        "count": 399528,
         "max": 10,
         "star_count": 4.5,
         "value": 8.5
@@ -9392,8 +7953,8 @@
       "vendor_desc": "",
       "vendor_icons": [
         "https://img9.doubanio.com/f/frodo/fbc90f355fc45d5d2056e0d88c697f9414b56b44/pics/vendors/tencent.png",
-        "https://img3.doubanio.com/f/frodo/6fa5caade3ca480ccd95f455ee4d195ee342eb90/pics/vendors/youku.png",
-        "https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png"
+        "https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png",
+        "https://img9.doubanio.com/f/frodo/88a62f5e0cf9981c910e60f4421c3e66aac2c9bc/pics/vendors/bilibili.png"
       ],
       "year": "2011"
     },
@@ -9500,7 +8061,7 @@
         "2009-04-15(中国大陆)"
       ],
       "rating": {
-        "count": 193555,
+        "count": 193567,
         "max": 10,
         "star_count": 4,
         "value": 7.9
@@ -9515,8 +8076,8 @@
       "vendor_desc": "",
       "vendor_icons": [
         "https://img9.doubanio.com/f/frodo/fbc90f355fc45d5d2056e0d88c697f9414b56b44/pics/vendors/tencent.png",
-        "https://img3.doubanio.com/f/frodo/6fa5caade3ca480ccd95f455ee4d195ee342eb90/pics/vendors/youku.png",
-        "https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png"
+        "https://img9.doubanio.com/f/frodo/88a62f5e0cf9981c910e60f4421c3e66aac2c9bc/pics/vendors/bilibili.png",
+        "https://img3.doubanio.com/f/frodo/6fa5caade3ca480ccd95f455ee4d195ee342eb90/pics/vendors/youku.png"
       ],
       "year": "2009"
     },
@@ -9629,7 +8190,7 @@
         "2006-06-16(美国)"
       ],
       "rating": {
-        "count": 170178,
+        "count": 170199,
         "max": 10,
         "star_count": 3.5,
         "value": 7.1
@@ -9644,8 +8205,8 @@
       "vendor_desc": "",
       "vendor_icons": [
         "https://img9.doubanio.com/f/frodo/fbc90f355fc45d5d2056e0d88c697f9414b56b44/pics/vendors/tencent.png",
-        "https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png",
-        "https://img3.doubanio.com/f/frodo/6fa5caade3ca480ccd95f455ee4d195ee342eb90/pics/vendors/youku.png"
+        "https://img3.doubanio.com/f/frodo/6fa5caade3ca480ccd95f455ee4d195ee342eb90/pics/vendors/youku.png",
+        "https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png"
       ],
       "year": "2006"
     },
@@ -9776,7 +8337,7 @@
         "2003-06-03(美国)"
       ],
       "rating": {
-        "count": 172367,
+        "count": 172378,
         "max": 10,
         "star_count": 4,
         "value": 7.5
@@ -9923,7 +8484,7 @@
         "2001-06-22(美国)"
       ],
       "rating": {
-        "count": 226702,
+        "count": 226723,
         "max": 10,
         "star_count": 4,
         "value": 7.9
@@ -9938,7 +8499,7 @@
       "vendor_desc": "",
       "vendor_icons": [
         "https://img9.doubanio.com/f/frodo/fbc90f355fc45d5d2056e0d88c697f9414b56b44/pics/vendors/tencent.png",
-        "https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png",
+        "https://img9.doubanio.com/f/frodo/88a62f5e0cf9981c910e60f4421c3e66aac2c9bc/pics/vendors/bilibili.png",
         "https://img3.doubanio.com/f/frodo/6fa5caade3ca480ccd95f455ee4d195ee342eb90/pics/vendors/youku.png"
       ],
       "year": "2001"
@@ -10102,7 +8663,7 @@
         "2023-05-17(中国大陆)"
       ],
       "rating": {
-        "count": 201066,
+        "count": 201073,
         "max": 10,
         "star_count": 3,
         "value": 6.1
@@ -10402,7 +8963,7 @@
         "2023-07-20(中国大陆)"
       ],
       "rating": {
-        "count": 1303800,
+        "count": 1303872,
         "max": 10,
         "star_count": 4,
         "value": 7.7
@@ -10417,8 +8978,8 @@
       "vendor_desc": "",
       "vendor_icons": [
         "https://img9.doubanio.com/f/frodo/fbc90f355fc45d5d2056e0d88c697f9414b56b44/pics/vendors/tencent.png",
-        "https://img3.doubanio.com/f/frodo/6fa5caade3ca480ccd95f455ee4d195ee342eb90/pics/vendors/youku.png",
-        "https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png"
+        "https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png",
+        "https://img3.doubanio.com/f/frodo/6fa5caade3ca480ccd95f455ee4d195ee342eb90/pics/vendors/youku.png"
       ],
       "year": "2023"
     },
@@ -10563,7 +9124,7 @@
         "2022-12-23(中国大陆)"
       ],
       "rating": {
-        "count": 128729,
+        "count": 128750,
         "max": 10,
         "star_count": 4,
         "value": 8.1
@@ -10659,7 +9220,7 @@
         "2023-09-06(奇幻电影节)"
       ],
       "rating": {
-        "count": 1623,
+        "count": 1625,
         "max": 10,
         "star_count": 2.5,
         "value": 5
@@ -10821,7 +9382,7 @@
         "2024-04-04(中国大陆)"
       ],
       "rating": {
-        "count": 26287,
+        "count": 26290,
         "max": 10,
         "star_count": 2,
         "value": 4.2
@@ -10971,7 +9532,7 @@
         "2023-10-07(西班牙)"
       ],
       "rating": {
-        "count": 383,
+        "count": 384,
         "max": 10,
         "star_count": 2,
         "value": 4.4
@@ -10991,108 +9552,6 @@
       "玄幻"
     ],
     "vote_count": 0,
-    "media_type": "movie"
-  },
-  {
-    "charts": [],
-    "comment": "为自由而战",
-    "create_time": "2024-05-29 22:56:52",
-    "id": 4201843234,
-    "is_editable": false,
-    "is_private": false,
-    "platforms": [],
-    "rating": {
-      "count": 1,
-      "max": 5,
-      "star_count": 3,
-      "value": 3
-    },
-    "sharing_text": "我的评分：★★★ 为自由而战 https://www.douban.com/doubanapp/dispatch/movie/36902263 来自@豆瓣App",
-    "sharing_url": "https://www.douban.com/doubanapp/dispatch?uri=/subject/36902263/interest/4201843234",
-    "status": "done",
-    "subject": {
-      "actors": [
-        {
-          "name": "谭耀文"
-        },
-        {
-          "name": "代斯"
-        },
-        {
-          "name": "吴孟达"
-        },
-        {
-          "name": "张亚坤"
-        }
-      ],
-      "album_no_interact": false,
-      "article_intros": [],
-      "card_subtitle": "2024 / 中国大陆 / 动作 科幻 战争 / 李麒麟 / 谭耀文 代斯",
-      "color_scheme": {
-        "_base_color": [
-          0.059523809523809514,
-          0.4117647058823529,
-          0.13333333333333333
-        ],
-        "_avg_color": [
-          0.09803921568627445,
-          0.23448275862068962,
-          0.5686274509803921
-        ],
-        "primary_color_light": "a57961",
-        "primary_color_dark": "7f5d4b",
-        "secondary_color": "f9f6f4",
-        "is_dark": true
-      },
-      "controversy_reason": "",
-      "cover_url": "https://dou.img.lithub.cc/movie/36902263.jpg",
-      "directors": [
-        {
-          "name": "李麒麟"
-        }
-      ],
-      "genres": [
-        "动作",
-        "科幻",
-        "战争"
-      ],
-      "has_linewatch": true,
-      "honor_infos": [],
-      "id": "36902263",
-      "is_released": true,
-      "is_show": false,
-      "null_rating_reason": "暂无评分",
-      "pic": {
-        "large": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2908505824.jpg",
-        "normal": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2908505824.jpg"
-      },
-      "pubdate": [
-        "2024-05-25(中国大陆网络)"
-      ],
-      "rating": {
-        "count": 0,
-        "max": 10,
-        "star_count": 0,
-        "value": 0
-      },
-      "release_date": null,
-      "sharing_url": "https://www.douban.com/doubanapp/dispatch/movie/36902263",
-      "subtype": "movie",
-      "title": "变体",
-      "type": "movie",
-      "uri": "douban://douban.com/movie/36902263",
-      "url": "https://movie.douban.com/subject/36902263/",
-      "vendor_desc": "",
-      "vendor_icons": [
-        "https://img9.doubanio.com/f/frodo/fbc90f355fc45d5d2056e0d88c697f9414b56b44/pics/vendors/tencent.png",
-        "https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png"
-      ],
-      "year": "2024"
-    },
-    "tags": [
-      "科幻"
-    ],
-    "vote_count": 2,
     "media_type": "movie"
   },
   {
@@ -11217,7 +9676,7 @@
         "2024-05-24(美国网络)"
       ],
       "rating": {
-        "count": 12487,
+        "count": 12489,
         "max": 10,
         "star_count": 3,
         "value": 5.9
@@ -11523,7 +9982,7 @@
         "2021-10-01(美国)"
       ],
       "rating": {
-        "count": 216940,
+        "count": 216988,
         "max": 10,
         "star_count": 2.5,
         "value": 5.1
@@ -11677,7 +10136,7 @@
         "2024-05-24(中国大陆)"
       ],
       "rating": {
-        "count": 45774,
+        "count": 45781,
         "max": 10,
         "star_count": 3.5,
         "value": 6.6
@@ -11692,8 +10151,8 @@
       "vendor_desc": "",
       "vendor_icons": [
         "https://img9.doubanio.com/f/frodo/fbc90f355fc45d5d2056e0d88c697f9414b56b44/pics/vendors/tencent.png",
-        "https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png",
-        "https://img9.doubanio.com/f/frodo/88a62f5e0cf9981c910e60f4421c3e66aac2c9bc/pics/vendors/bilibili.png"
+        "https://img3.doubanio.com/f/frodo/6fa5caade3ca480ccd95f455ee4d195ee342eb90/pics/vendors/youku.png",
+        "https://img2.doubanio.com/f/frodo/8e1b7f8b48804cf759fc411e75d62c5ffd4f8f42/pics/vendors/migu_video.png"
       ],
       "year": "2024"
     },
@@ -11835,7 +10294,7 @@
         "2024-03-29(美国/中国大陆)"
       ],
       "rating": {
-        "count": 201122,
+        "count": 201144,
         "max": 10,
         "star_count": 3.5,
         "value": 6.5
@@ -11850,8 +10309,8 @@
       "vendor_desc": "",
       "vendor_icons": [
         "https://img9.doubanio.com/f/frodo/fbc90f355fc45d5d2056e0d88c697f9414b56b44/pics/vendors/tencent.png",
-        "https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png",
-        "https://img3.doubanio.com/f/frodo/6fa5caade3ca480ccd95f455ee4d195ee342eb90/pics/vendors/youku.png"
+        "https://img9.doubanio.com/f/frodo/88a62f5e0cf9981c910e60f4421c3e66aac2c9bc/pics/vendors/bilibili.png",
+        "https://img2.doubanio.com/f/frodo/8e1b7f8b48804cf759fc411e75d62c5ffd4f8f42/pics/vendors/migu_video.png"
       ],
       "year": "2024"
     },
@@ -11955,7 +10414,7 @@
         "2023-10-26(泰国)"
       ],
       "rating": {
-        "count": 6899,
+        "count": 6901,
         "max": 10,
         "star_count": 3,
         "value": 5.5
@@ -12067,7 +10526,7 @@
         "2023-12-28(德国)"
       ],
       "rating": {
-        "count": 5910,
+        "count": 5912,
         "max": 10,
         "star_count": 3,
         "value": 5.8
@@ -12224,7 +10683,7 @@
         "2024-03-08(中国大陆)"
       ],
       "rating": {
-        "count": 565334,
+        "count": 565540,
         "max": 10,
         "star_count": 4,
         "value": 8.1
@@ -12239,8 +10698,8 @@
       "vendor_desc": "",
       "vendor_icons": [
         "https://img9.doubanio.com/f/frodo/fbc90f355fc45d5d2056e0d88c697f9414b56b44/pics/vendors/tencent.png",
-        "https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png",
-        "https://img3.doubanio.com/f/frodo/6fa5caade3ca480ccd95f455ee4d195ee342eb90/pics/vendors/youku.png"
+        "https://img3.doubanio.com/f/frodo/6fa5caade3ca480ccd95f455ee4d195ee342eb90/pics/vendors/youku.png",
+        "https://img2.doubanio.com/f/frodo/8e1b7f8b48804cf759fc411e75d62c5ffd4f8f42/pics/vendors/migu_video.png"
       ],
       "year": "2024"
     },
@@ -12515,7 +10974,7 @@
         "2018-03-02(中国大陆)"
       ],
       "rating": {
-        "count": 502997,
+        "count": 503019,
         "max": 10,
         "star_count": 4,
         "value": 8.4
@@ -12530,7 +10989,7 @@
       "vendor_desc": "",
       "vendor_icons": [
         "https://img9.doubanio.com/f/frodo/fbc90f355fc45d5d2056e0d88c697f9414b56b44/pics/vendors/tencent.png",
-        "https://img9.doubanio.com/f/frodo/88a62f5e0cf9981c910e60f4421c3e66aac2c9bc/pics/vendors/bilibili.png",
+        "https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png",
         "https://img3.doubanio.com/f/frodo/6fa5caade3ca480ccd95f455ee4d195ee342eb90/pics/vendors/youku.png"
       ],
       "year": "2015"
@@ -12658,7 +11117,7 @@
         "2024-03-12(西南偏南电影节)"
       ],
       "rating": {
-        "count": 9201,
+        "count": 9202,
         "max": 10,
         "star_count": 3,
         "value": 5.6
@@ -12768,7 +11227,7 @@
         "2023-02-10(日本)"
       ],
       "rating": {
-        "count": 6897,
+        "count": 6899,
         "max": 10,
         "star_count": 3,
         "value": 6.3
@@ -13080,7 +11539,7 @@
         "2023-03-31(美国/中国大陆)"
       ],
       "rating": {
-        "count": 180980,
+        "count": 181004,
         "max": 10,
         "star_count": 4,
         "value": 7.6
@@ -13095,8 +11554,8 @@
       "vendor_desc": "",
       "vendor_icons": [
         "https://img9.doubanio.com/f/frodo/fbc90f355fc45d5d2056e0d88c697f9414b56b44/pics/vendors/tencent.png",
-        "https://img3.doubanio.com/f/frodo/6fa5caade3ca480ccd95f455ee4d195ee342eb90/pics/vendors/youku.png",
-        "https://img9.doubanio.com/f/frodo/88a62f5e0cf9981c910e60f4421c3e66aac2c9bc/pics/vendors/bilibili.png"
+        "https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png",
+        "https://img3.doubanio.com/f/frodo/6fa5caade3ca480ccd95f455ee4d195ee342eb90/pics/vendors/youku.png"
       ],
       "year": "2023"
     },
@@ -13369,7 +11828,7 @@
         "2022-09-23(美国)"
       ],
       "rating": {
-        "count": 1533,
+        "count": 1534,
         "max": 10,
         "star_count": 3,
         "value": 6.2
@@ -13383,8 +11842,8 @@
       "url": "https://movie.douban.com/subject/35284113/",
       "vendor_desc": "",
       "vendor_icons": [
-        "https://img2.doubanio.com/f/frodo/8e1b7f8b48804cf759fc411e75d62c5ffd4f8f42/pics/vendors/migu_video.png",
-        "https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png"
+        "https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png",
+        "https://img2.doubanio.com/f/frodo/8e1b7f8b48804cf759fc411e75d62c5ffd4f8f42/pics/vendors/migu_video.png"
       ],
       "year": "2022"
     },
@@ -13564,7 +12023,7 @@
         "2023-03-17(美国/中国大陆)"
       ],
       "rating": {
-        "count": 68153,
+        "count": 68161,
         "max": 10,
         "star_count": 2.5,
         "value": 5.3
@@ -13695,7 +12154,7 @@
         "2016-02-12(美国)"
       ],
       "rating": {
-        "count": 524577,
+        "count": 524637,
         "max": 10,
         "star_count": 4,
         "value": 7.9
@@ -13837,7 +12296,7 @@
         "2017-06-02(中国大陆)"
       ],
       "rating": {
-        "count": 489845,
+        "count": 489866,
         "max": 10,
         "star_count": 3.5,
         "value": 7.1
@@ -13852,8 +12311,8 @@
       "vendor_desc": "",
       "vendor_icons": [
         "https://img9.doubanio.com/f/frodo/fbc90f355fc45d5d2056e0d88c697f9414b56b44/pics/vendors/tencent.png",
-        "https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png",
-        "https://img3.doubanio.com/f/frodo/6fa5caade3ca480ccd95f455ee4d195ee342eb90/pics/vendors/youku.png"
+        "https://img9.doubanio.com/f/frodo/88a62f5e0cf9981c910e60f4421c3e66aac2c9bc/pics/vendors/bilibili.png",
+        "https://img2.doubanio.com/f/frodo/8e1b7f8b48804cf759fc411e75d62c5ffd4f8f42/pics/vendors/migu_video.png"
       ],
       "year": "2017"
     },
@@ -14066,7 +12525,7 @@
         "2018-12-07(中国大陆)"
       ],
       "rating": {
-        "count": 928781,
+        "count": 928820,
         "max": 10,
         "star_count": 4,
         "value": 7.6
@@ -14082,7 +12541,7 @@
       "vendor_icons": [
         "https://img9.doubanio.com/f/frodo/fbc90f355fc45d5d2056e0d88c697f9414b56b44/pics/vendors/tencent.png",
         "https://img2.doubanio.com/f/frodo/8e1b7f8b48804cf759fc411e75d62c5ffd4f8f42/pics/vendors/migu_video.png",
-        "https://img3.doubanio.com/f/frodo/6fa5caade3ca480ccd95f455ee4d195ee342eb90/pics/vendors/youku.png"
+        "https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png"
       ],
       "year": "2018"
     },
@@ -14196,7 +12655,7 @@
         "2018-04-13(中国大陆)"
       ],
       "rating": {
-        "count": 395856,
+        "count": 395900,
         "max": 10,
         "star_count": 3.5,
         "value": 7.2
@@ -14211,8 +12670,8 @@
       "vendor_desc": "",
       "vendor_icons": [
         "https://img9.doubanio.com/f/frodo/fbc90f355fc45d5d2056e0d88c697f9414b56b44/pics/vendors/tencent.png",
-        "https://img3.doubanio.com/f/frodo/6fa5caade3ca480ccd95f455ee4d195ee342eb90/pics/vendors/youku.png",
-        "https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png"
+        "https://img2.doubanio.com/f/frodo/8e1b7f8b48804cf759fc411e75d62c5ffd4f8f42/pics/vendors/migu_video.png",
+        "https://img3.doubanio.com/f/frodo/6fa5caade3ca480ccd95f455ee4d195ee342eb90/pics/vendors/youku.png"
       ],
       "year": "2018"
     },
@@ -14452,7 +12911,7 @@
         "2018-11-09(中国大陆)"
       ],
       "rating": {
-        "count": 894661,
+        "count": 894718,
         "max": 10,
         "star_count": 3.5,
         "value": 7.2
@@ -14468,7 +12927,7 @@
       "vendor_icons": [
         "https://img9.doubanio.com/f/frodo/fbc90f355fc45d5d2056e0d88c697f9414b56b44/pics/vendors/tencent.png",
         "https://img9.doubanio.com/f/frodo/88a62f5e0cf9981c910e60f4421c3e66aac2c9bc/pics/vendors/bilibili.png",
-        "https://img3.doubanio.com/f/frodo/6fa5caade3ca480ccd95f455ee4d195ee342eb90/pics/vendors/youku.png"
+        "https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png"
       ],
       "year": "2018"
     },
@@ -14621,7 +13080,7 @@
         "2019-02-22(中国大陆)"
       ],
       "rating": {
-        "count": 644401,
+        "count": 644430,
         "max": 10,
         "star_count": 4,
         "value": 7.5
@@ -14636,8 +13095,8 @@
       "vendor_desc": "",
       "vendor_icons": [
         "https://img9.doubanio.com/f/frodo/fbc90f355fc45d5d2056e0d88c697f9414b56b44/pics/vendors/tencent.png",
-        "https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png",
-        "https://img9.doubanio.com/f/frodo/88a62f5e0cf9981c910e60f4421c3e66aac2c9bc/pics/vendors/bilibili.png"
+        "https://img9.doubanio.com/f/frodo/88a62f5e0cf9981c910e60f4421c3e66aac2c9bc/pics/vendors/bilibili.png",
+        "https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png"
       ],
       "year": "2019"
     },
@@ -14775,7 +13234,7 @@
         "2021-10-22(美国/中国大陆)"
       ],
       "rating": {
-        "count": 794053,
+        "count": 794501,
         "max": 10,
         "star_count": 4,
         "value": 7.7
@@ -14790,8 +13249,8 @@
       "vendor_desc": "",
       "vendor_icons": [
         "https://img9.doubanio.com/f/frodo/fbc90f355fc45d5d2056e0d88c697f9414b56b44/pics/vendors/tencent.png",
-        "https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png",
-        "https://img9.doubanio.com/f/frodo/88a62f5e0cf9981c910e60f4421c3e66aac2c9bc/pics/vendors/bilibili.png"
+        "https://img3.doubanio.com/f/frodo/6fa5caade3ca480ccd95f455ee4d195ee342eb90/pics/vendors/youku.png",
+        "https://img2.doubanio.com/f/frodo/8e1b7f8b48804cf759fc411e75d62c5ffd4f8f42/pics/vendors/migu_video.png"
       ],
       "year": "2021"
     },
@@ -14914,7 +13373,7 @@
         "2018-03-30(中国大陆)"
       ],
       "rating": {
-        "count": 1547422,
+        "count": 1547556,
         "max": 10,
         "star_count": 4.5,
         "value": 8.6
@@ -14929,8 +13388,8 @@
       "vendor_desc": "",
       "vendor_icons": [
         "https://img9.doubanio.com/f/frodo/fbc90f355fc45d5d2056e0d88c697f9414b56b44/pics/vendors/tencent.png",
-        "https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png",
-        "https://img3.doubanio.com/f/frodo/6fa5caade3ca480ccd95f455ee4d195ee342eb90/pics/vendors/youku.png"
+        "https://img2.doubanio.com/f/frodo/8e1b7f8b48804cf759fc411e75d62c5ffd4f8f42/pics/vendors/migu_video.png",
+        "https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png"
       ],
       "year": "2018"
     },
@@ -15191,7 +13650,7 @@
         "2010-09-24(纽约电影节)"
       ],
       "rating": {
-        "count": 511867,
+        "count": 511925,
         "max": 10,
         "star_count": 4,
         "value": 8.2
@@ -15356,7 +13815,7 @@
         "2017-11-24(中国大陆)"
       ],
       "rating": {
-        "count": 2043103,
+        "count": 2043382,
         "max": 10,
         "star_count": 4.5,
         "value": 9.1
