@@ -103,7 +103,7 @@
         "2026-09-19(奥斯汀奇幻电影节)"
       ],
       "rating": {
-        "count": 2775,
+        "count": 2792,
         "max": 10,
         "star_count": 2.5,
         "value": 5.4
@@ -273,7 +273,7 @@
         "1989-06-02(多伦多首映)"
       ],
       "rating": {
-        "count": 909363,
+        "count": 909510,
         "max": 10,
         "star_count": 4.5,
         "value": 9.2
@@ -288,8 +288,8 @@
       "vendor_desc": "",
       "vendor_icons": [
         "https://img9.doubanio.com/f/frodo/fbc90f355fc45d5d2056e0d88c697f9414b56b44/pics/vendors/tencent.png",
-        "https://img3.doubanio.com/f/frodo/6fa5caade3ca480ccd95f455ee4d195ee342eb90/pics/vendors/youku.png",
-        "https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png"
+        "https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png",
+        "https://img3.doubanio.com/f/frodo/6fa5caade3ca480ccd95f455ee4d195ee342eb90/pics/vendors/youku.png"
       ],
       "year": "1989"
     },
@@ -421,7 +421,7 @@
         "2026-10-05(中国大陆)"
       ],
       "rating": {
-        "count": 268408,
+        "count": 269380,
         "max": 10,
         "star_count": 3.5,
         "value": 7.3
@@ -532,7 +532,7 @@
         "2026-07-02(日本)"
       ],
       "rating": {
-        "count": 12870,
+        "count": 12872,
         "max": 10,
         "star_count": 3.5,
         "value": 6.6
@@ -961,7 +961,7 @@
         "2026-07-30(中国大陆)"
       ],
       "rating": {
-        "count": 51879,
+        "count": 51915,
         "max": 10,
         "star_count": 3,
         "value": 6.5
@@ -1089,7 +1089,7 @@
         "2016-07-04(中国大陆)"
       ],
       "rating": {
-        "count": 169421,
+        "count": 169435,
         "max": 10,
         "star_count": 3.5,
         "value": 7.2
@@ -1209,7 +1209,14 @@
         "犯罪"
       ],
       "has_linewatch": true,
-      "honor_infos": [],
+      "honor_infos": [
+        {
+          "kind": "movie",
+          "rank": 35,
+          "title": "第98届美国国家评论协会奖获奖名单",
+          "uri": "douban://douban.com/subject_collection/ECCRFVBMY?type=rank&category=movie&rank_type=award_movie"
+        }
+      ],
       "id": "36877245",
       "is_released": true,
       "is_show": false,
@@ -1222,7 +1229,7 @@
         "2026-06-11(中国大陆)"
       ],
       "rating": {
-        "count": 199690,
+        "count": 199816,
         "max": 10,
         "star_count": 4,
         "value": 7.5
@@ -1237,7 +1244,7 @@
       "vendor_desc": "",
       "vendor_icons": [
         "https://img9.doubanio.com/f/frodo/fbc90f355fc45d5d2056e0d88c697f9414b56b44/pics/vendors/tencent.png",
-        "https://img2.doubanio.com/f/frodo/8e1b7f8b48804cf759fc411e75d62c5ffd4f8f42/pics/vendors/migu_video.png",
+        "https://img3.doubanio.com/f/frodo/6fa5caade3ca480ccd95f455ee4d195ee342eb90/pics/vendors/youku.png",
         "https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png"
       ],
       "year": "2025"
@@ -1373,7 +1380,7 @@
         "2026-02-25(美国网络)"
       ],
       "rating": {
-        "count": 3037,
+        "count": 3038,
         "max": 10,
         "star_count": 3,
         "value": 6
@@ -1480,7 +1487,7 @@
         "2026-02-14(中国大陆网络)"
       ],
       "rating": {
-        "count": 5896,
+        "count": 5900,
         "max": 10,
         "star_count": 3,
         "value": 6.2
@@ -1495,8 +1502,8 @@
       "vendor_desc": "",
       "vendor_icons": [
         "https://img9.doubanio.com/f/frodo/fbc90f355fc45d5d2056e0d88c697f9414b56b44/pics/vendors/tencent.png",
-        "https://img2.doubanio.com/f/frodo/8e1b7f8b48804cf759fc411e75d62c5ffd4f8f42/pics/vendors/migu_video.png",
-        "https://img3.doubanio.com/f/frodo/6fa5caade3ca480ccd95f455ee4d195ee342eb90/pics/vendors/youku.png"
+        "https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png",
+        "https://img2.doubanio.com/f/frodo/8e1b7f8b48804cf759fc411e75d62c5ffd4f8f42/pics/vendors/migu_video.png"
       ],
       "year": "2026"
     },
@@ -1638,7 +1645,7 @@
         "2026-01-23(美国/中国大陆)"
       ],
       "rating": {
-        "count": 44738,
+        "count": 44753,
         "max": 10,
         "star_count": 2,
         "value": 4.3
@@ -1653,8 +1660,8 @@
       "vendor_desc": "",
       "vendor_icons": [
         "https://img9.doubanio.com/f/frodo/fbc90f355fc45d5d2056e0d88c697f9414b56b44/pics/vendors/tencent.png",
-        "https://img3.doubanio.com/f/frodo/6fa5caade3ca480ccd95f455ee4d195ee342eb90/pics/vendors/youku.png",
-        "https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png"
+        "https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png",
+        "https://img2.doubanio.com/f/frodo/8e1b7f8b48804cf759fc411e75d62c5ffd4f8f42/pics/vendors/migu_video.png"
       ],
       "year": "2026"
     },
@@ -1868,7 +1875,7 @@
         "2025-07-18(中国大陆)"
       ],
       "rating": {
-        "count": 555215,
+        "count": 555416,
         "max": 10,
         "star_count": 4,
         "value": 7.5
@@ -1996,7 +2003,7 @@
         "2020-12-11(中国大陆)"
       ],
       "rating": {
-        "count": 67091,
+        "count": 67097,
         "max": 10,
         "star_count": 4,
         "value": 7.5
@@ -2011,7 +2018,7 @@
       "vendor_desc": "",
       "vendor_icons": [
         "https://img9.doubanio.com/f/frodo/fbc90f355fc45d5d2056e0d88c697f9414b56b44/pics/vendors/tencent.png",
-        "https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png",
+        "https://img2.doubanio.com/f/frodo/8e1b7f8b48804cf759fc411e75d62c5ffd4f8f42/pics/vendors/migu_video.png",
         "https://img9.doubanio.com/f/frodo/88a62f5e0cf9981c910e60f4421c3e66aac2c9bc/pics/vendors/bilibili.png"
       ],
       "year": "2019"
@@ -2148,7 +2155,7 @@
         "2025-10-10(美国)"
       ],
       "rating": {
-        "count": 7010,
+        "count": 7013,
         "max": 10,
         "star_count": 3,
         "value": 5.7
@@ -2318,10 +2325,10 @@
         "2022-06-10(美国/中国大陆)"
       ],
       "rating": {
-        "count": 271375,
+        "count": 271388,
         "max": 10,
         "star_count": 3,
-        "value": 6.1
+        "value": 6
       },
       "release_date": null,
       "sharing_url": "https://www.douban.com/doubanapp/dispatch/movie/26873582",
@@ -2470,7 +2477,7 @@
         "2018-06-15(中国大陆)"
       ],
       "rating": {
-        "count": 409322,
+        "count": 409337,
         "max": 10,
         "star_count": 3.5,
         "value": 6.6
@@ -2612,7 +2619,7 @@
         "2015-06-10(中国大陆)"
       ],
       "rating": {
-        "count": 479100,
+        "count": 479128,
         "max": 10,
         "star_count": 4,
         "value": 7.8
@@ -2627,7 +2634,7 @@
       "vendor_desc": "",
       "vendor_icons": [
         "https://img9.doubanio.com/f/frodo/fbc90f355fc45d5d2056e0d88c697f9414b56b44/pics/vendors/tencent.png",
-        "https://img9.doubanio.com/f/frodo/88a62f5e0cf9981c910e60f4421c3e66aac2c9bc/pics/vendors/bilibili.png",
+        "https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png",
         "https://img3.doubanio.com/f/frodo/6fa5caade3ca480ccd95f455ee4d195ee342eb90/pics/vendors/youku.png"
       ],
       "year": "2015"
@@ -2741,7 +2748,7 @@
         "2002-01-23(中国大陆)"
       ],
       "rating": {
-        "count": 140990,
+        "count": 141002,
         "max": 10,
         "star_count": 3.5,
         "value": 7.4
@@ -2756,8 +2763,8 @@
       "vendor_desc": "",
       "vendor_icons": [
         "https://img9.doubanio.com/f/frodo/fbc90f355fc45d5d2056e0d88c697f9414b56b44/pics/vendors/tencent.png",
-        "https://img9.doubanio.com/f/frodo/88a62f5e0cf9981c910e60f4421c3e66aac2c9bc/pics/vendors/bilibili.png",
-        "https://img3.doubanio.com/f/frodo/6fa5caade3ca480ccd95f455ee4d195ee342eb90/pics/vendors/youku.png"
+        "https://img3.doubanio.com/f/frodo/6fa5caade3ca480ccd95f455ee4d195ee342eb90/pics/vendors/youku.png",
+        "https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png"
       ],
       "year": "2001"
     },
@@ -2870,7 +2877,7 @@
         "1997-08-07(中国大陆)"
       ],
       "rating": {
-        "count": 176068,
+        "count": 176077,
         "max": 10,
         "star_count": 4,
         "value": 7.6
@@ -3000,7 +3007,7 @@
         "2013-08-20(中国大陆 3D)"
       ],
       "rating": {
-        "count": 362510,
+        "count": 362535,
         "max": 10,
         "star_count": 4,
         "value": 8.3
@@ -3015,7 +3022,7 @@
       "vendor_desc": "",
       "vendor_icons": [
         "https://img9.doubanio.com/f/frodo/fbc90f355fc45d5d2056e0d88c697f9414b56b44/pics/vendors/tencent.png",
-        "https://img3.doubanio.com/f/frodo/6fa5caade3ca480ccd95f455ee4d195ee342eb90/pics/vendors/youku.png",
+        "https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png",
         "https://img9.doubanio.com/f/frodo/88a62f5e0cf9981c910e60f4421c3e66aac2c9bc/pics/vendors/bilibili.png"
       ],
       "year": "1993"
@@ -3138,7 +3145,7 @@
         "2025-07-02(中国大陆)"
       ],
       "rating": {
-        "count": 148278,
+        "count": 148300,
         "max": 10,
         "star_count": 3,
         "value": 5.7
@@ -3395,7 +3402,7 @@
         "2025-06-13(美国/中国大陆)"
       ],
       "rating": {
-        "count": 188509,
+        "count": 188560,
         "max": 10,
         "star_count": 4,
         "value": 8.3
@@ -3586,7 +3593,7 @@
         "2025-01-29(中国大陆)"
       ],
       "rating": {
-        "count": 423494,
+        "count": 423519,
         "max": 10,
         "star_count": 3,
         "value": 5.7
@@ -3712,7 +3719,7 @@
         "2022-10-07(锡切斯国际奇幻电影节)"
       ],
       "rating": {
-        "count": 2286,
+        "count": 2287,
         "max": 10,
         "star_count": 2.5,
         "value": 4.6
@@ -3869,7 +3876,7 @@
         "2025-06-06(美国网络)"
       ],
       "rating": {
-        "count": 27508,
+        "count": 27513,
         "max": 10,
         "star_count": 4,
         "value": 7.7
@@ -4071,7 +4078,7 @@
         "2025-03-07(中国大陆)"
       ],
       "rating": {
-        "count": 105559,
+        "count": 105591,
         "max": 10,
         "star_count": 3.5,
         "value": 6.6
@@ -4222,7 +4229,7 @@
         "2025-06-18(中国台湾)"
       ],
       "rating": {
-        "count": 36642,
+        "count": 36650,
         "max": 10,
         "star_count": 3,
         "value": 5.6
@@ -4369,7 +4376,7 @@
         "2025-06-27(美国)"
       ],
       "rating": {
-        "count": 23575,
+        "count": 23588,
         "max": 10,
         "star_count": 3.5,
         "value": 6.6
@@ -4383,9 +4390,9 @@
       "url": "https://movie.douban.com/subject/36217796/",
       "vendor_desc": "",
       "vendor_icons": [
-        "https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png",
+        "https://img9.doubanio.com/f/frodo/88a62f5e0cf9981c910e60f4421c3e66aac2c9bc/pics/vendors/bilibili.png",
         "https://img3.doubanio.com/f/frodo/6fa5caade3ca480ccd95f455ee4d195ee342eb90/pics/vendors/youku.png",
-        "https://img9.doubanio.com/f/frodo/88a62f5e0cf9981c910e60f4421c3e66aac2c9bc/pics/vendors/bilibili.png"
+        "https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png"
       ],
       "year": "2025"
     },
@@ -4528,7 +4535,7 @@
         "2025-04-11(中国大陆)"
       ],
       "rating": {
-        "count": 15884,
+        "count": 15888,
         "max": 10,
         "star_count": 3,
         "value": 5.9
@@ -4544,7 +4551,7 @@
       "vendor_icons": [
         "https://img9.doubanio.com/f/frodo/fbc90f355fc45d5d2056e0d88c697f9414b56b44/pics/vendors/tencent.png",
         "https://img9.doubanio.com/f/frodo/88a62f5e0cf9981c910e60f4421c3e66aac2c9bc/pics/vendors/bilibili.png",
-        "https://img3.doubanio.com/f/frodo/6fa5caade3ca480ccd95f455ee4d195ee342eb90/pics/vendors/youku.png"
+        "https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png"
       ],
       "year": "2025"
     },
@@ -4899,7 +4906,7 @@
         "2023-09-07(威尼斯电影节)"
       ],
       "rating": {
-        "count": 3786,
+        "count": 3790,
         "max": 10,
         "star_count": 2.5,
         "value": 5.1
@@ -5048,7 +5055,7 @@
         "2024-09-10(多伦多电影节)"
       ],
       "rating": {
-        "count": 6176,
+        "count": 6177,
         "max": 10,
         "star_count": 3,
         "value": 6.3
@@ -5452,8 +5459,8 @@
       "vendor_desc": "",
       "vendor_icons": [
         "https://img9.doubanio.com/f/frodo/fbc90f355fc45d5d2056e0d88c697f9414b56b44/pics/vendors/tencent.png",
-        "https://img2.doubanio.com/f/frodo/8e1b7f8b48804cf759fc411e75d62c5ffd4f8f42/pics/vendors/migu_video.png",
-        "https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png"
+        "https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png",
+        "https://img2.doubanio.com/f/frodo/8e1b7f8b48804cf759fc411e75d62c5ffd4f8f42/pics/vendors/migu_video.png"
       ],
       "year": "2024"
     },
@@ -5543,7 +5550,7 @@
       },
       "pubdate": [],
       "rating": {
-        "count": 3857,
+        "count": 3859,
         "max": 10,
         "star_count": 4.5,
         "value": 9.3
@@ -5669,8 +5676,8 @@
       "url": "https://movie.douban.com/subject/36963232/",
       "vendor_desc": "",
       "vendor_icons": [
-        "https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png",
-        "https://img3.doubanio.com/f/frodo/6fa5caade3ca480ccd95f455ee4d195ee342eb90/pics/vendors/youku.png"
+        "https://img3.doubanio.com/f/frodo/6fa5caade3ca480ccd95f455ee4d195ee342eb90/pics/vendors/youku.png",
+        "https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png"
       ],
       "year": "2024"
     },
@@ -5805,7 +5812,7 @@
         "2024-09-27(圣塞巴斯蒂安电影节)"
       ],
       "rating": {
-        "count": 31857,
+        "count": 31863,
         "max": 10,
         "star_count": 3,
         "value": 5.6
@@ -6159,7 +6166,7 @@
         "2024-09-06(美国网络)"
       ],
       "rating": {
-        "count": 9004,
+        "count": 9005,
         "max": 10,
         "star_count": 3,
         "value": 6.4
@@ -6314,8 +6321,8 @@
       "vendor_desc": "",
       "vendor_icons": [
         "https://img9.doubanio.com/f/frodo/fbc90f355fc45d5d2056e0d88c697f9414b56b44/pics/vendors/tencent.png",
-        "https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png",
-        "https://img9.doubanio.com/f/frodo/88a62f5e0cf9981c910e60f4421c3e66aac2c9bc/pics/vendors/bilibili.png"
+        "https://img9.doubanio.com/f/frodo/88a62f5e0cf9981c910e60f4421c3e66aac2c9bc/pics/vendors/bilibili.png",
+        "https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png"
       ],
       "year": "2024"
     },
@@ -6408,7 +6415,7 @@
         "2024-09-13(印度)"
       ],
       "rating": {
-        "count": 1163,
+        "count": 1165,
         "max": 10,
         "star_count": 3.5,
         "value": 6.6
@@ -6785,7 +6792,7 @@
         "2024-08-16(美国/中国大陆)"
       ],
       "rating": {
-        "count": 395907,
+        "count": 395975,
         "max": 10,
         "star_count": 3.5,
         "value": 7.3
@@ -6800,7 +6807,7 @@
       "vendor_desc": "",
       "vendor_icons": [
         "https://img9.doubanio.com/f/frodo/fbc90f355fc45d5d2056e0d88c697f9414b56b44/pics/vendors/tencent.png",
-        "https://img3.doubanio.com/f/frodo/6fa5caade3ca480ccd95f455ee4d195ee342eb90/pics/vendors/youku.png",
+        "https://img9.doubanio.com/f/frodo/88a62f5e0cf9981c910e60f4421c3e66aac2c9bc/pics/vendors/bilibili.png",
         "https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png"
       ],
       "year": "2024"
@@ -6900,7 +6907,7 @@
         "2024-03-08(西南偏南电影节)"
       ],
       "rating": {
-        "count": 15750,
+        "count": 15754,
         "max": 10,
         "star_count": 3,
         "value": 6.3
@@ -7154,7 +7161,7 @@
         "2024-06-28(美国/中国大陆)"
       ],
       "rating": {
-        "count": 69638,
+        "count": 69643,
         "max": 10,
         "star_count": 2.5,
         "value": 5.4
@@ -7309,7 +7316,7 @@
         "2023-09-23(美国奇幻影展)"
       ],
       "rating": {
-        "count": 8979,
+        "count": 8985,
         "max": 10,
         "star_count": 3.5,
         "value": 6.8
@@ -7323,8 +7330,8 @@
       "url": "https://movie.douban.com/subject/36160576/",
       "vendor_desc": "",
       "vendor_icons": [
-        "https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png",
-        "https://img9.doubanio.com/f/frodo/88a62f5e0cf9981c910e60f4421c3e66aac2c9bc/pics/vendors/bilibili.png"
+        "https://img9.doubanio.com/f/frodo/88a62f5e0cf9981c910e60f4421c3e66aac2c9bc/pics/vendors/bilibili.png",
+        "https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png"
       ],
       "year": "2023"
     },
@@ -7463,7 +7470,7 @@
         "2024-06-07(中国大陆)"
       ],
       "rating": {
-        "count": 159700,
+        "count": 159728,
         "max": 10,
         "star_count": 3.5,
         "value": 7.4
@@ -7615,8 +7622,8 @@
       "url": "https://movie.douban.com/subject/30365461/",
       "vendor_desc": "",
       "vendor_icons": [
-        "https://img9.doubanio.com/f/frodo/88a62f5e0cf9981c910e60f4421c3e66aac2c9bc/pics/vendors/bilibili.png",
-        "https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png"
+        "https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png",
+        "https://img9.doubanio.com/f/frodo/88a62f5e0cf9981c910e60f4421c3e66aac2c9bc/pics/vendors/bilibili.png"
       ],
       "year": "2024"
     },
@@ -7981,8 +7988,8 @@
       "vendor_desc": "",
       "vendor_icons": [
         "https://img9.doubanio.com/f/frodo/fbc90f355fc45d5d2056e0d88c697f9414b56b44/pics/vendors/tencent.png",
-        "https://img3.doubanio.com/f/frodo/6fa5caade3ca480ccd95f455ee4d195ee342eb90/pics/vendors/youku.png",
-        "https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png"
+        "https://img2.doubanio.com/f/frodo/8e1b7f8b48804cf759fc411e75d62c5ffd4f8f42/pics/vendors/migu_video.png",
+        "https://img3.doubanio.com/f/frodo/6fa5caade3ca480ccd95f455ee4d195ee342eb90/pics/vendors/youku.png"
       ],
       "year": "2024"
     },
@@ -8087,8 +8094,8 @@
       "vendor_desc": "",
       "vendor_icons": [
         "https://img9.doubanio.com/f/frodo/fbc90f355fc45d5d2056e0d88c697f9414b56b44/pics/vendors/tencent.png",
-        "https://img3.doubanio.com/f/frodo/6fa5caade3ca480ccd95f455ee4d195ee342eb90/pics/vendors/youku.png",
-        "https://img2.doubanio.com/f/frodo/8e1b7f8b48804cf759fc411e75d62c5ffd4f8f42/pics/vendors/migu_video.png"
+        "https://img2.doubanio.com/f/frodo/8e1b7f8b48804cf759fc411e75d62c5ffd4f8f42/pics/vendors/migu_video.png",
+        "https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png"
       ],
       "year": "2024"
     },
@@ -8375,7 +8382,7 @@
         "2023-08-11(中国大陆)"
       ],
       "rating": {
-        "count": 15269,
+        "count": 15272,
         "max": 10,
         "star_count": 3.5,
         "value": 6.8
@@ -8635,7 +8642,7 @@
         "2023-09-15(中国大陆)"
       ],
       "rating": {
-        "count": 51082,
+        "count": 51086,
         "max": 10,
         "star_count": 2.5,
         "value": 4.8
@@ -8650,8 +8657,8 @@
       "vendor_desc": "",
       "vendor_icons": [
         "https://img9.doubanio.com/f/frodo/fbc90f355fc45d5d2056e0d88c697f9414b56b44/pics/vendors/tencent.png",
-        "https://img9.doubanio.com/f/frodo/88a62f5e0cf9981c910e60f4421c3e66aac2c9bc/pics/vendors/bilibili.png",
-        "https://img2.doubanio.com/f/frodo/8e1b7f8b48804cf759fc411e75d62c5ffd4f8f42/pics/vendors/migu_video.png"
+        "https://img2.doubanio.com/f/frodo/8e1b7f8b48804cf759fc411e75d62c5ffd4f8f42/pics/vendors/migu_video.png",
+        "https://img9.doubanio.com/f/frodo/88a62f5e0cf9981c910e60f4421c3e66aac2c9bc/pics/vendors/bilibili.png"
       ],
       "year": "2023"
     },
@@ -8801,7 +8808,7 @@
         "2021-05-21(中国大陆)"
       ],
       "rating": {
-        "count": 219619,
+        "count": 219630,
         "max": 10,
         "star_count": 2.5,
         "value": 5.1
@@ -8815,9 +8822,9 @@
       "url": "https://movie.douban.com/subject/25728006/",
       "vendor_desc": "",
       "vendor_icons": [
-        "https://img9.doubanio.com/f/frodo/88a62f5e0cf9981c910e60f4421c3e66aac2c9bc/pics/vendors/bilibili.png",
+        "https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png",
         "https://img3.doubanio.com/f/frodo/6fa5caade3ca480ccd95f455ee4d195ee342eb90/pics/vendors/youku.png",
-        "https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png"
+        "https://img9.doubanio.com/f/frodo/88a62f5e0cf9981c910e60f4421c3e66aac2c9bc/pics/vendors/bilibili.png"
       ],
       "year": "2021"
     },
@@ -8942,7 +8949,7 @@
         "2017-04-14(中国大陆)"
       ],
       "rating": {
-        "count": 358476,
+        "count": 358489,
         "max": 10,
         "star_count": 3.5,
         "value": 7
@@ -9089,7 +9096,7 @@
         "2015-04-12(中国大陆)"
       ],
       "rating": {
-        "count": 516132,
+        "count": 516161,
         "max": 10,
         "star_count": 4,
         "value": 8.4
@@ -9104,7 +9111,7 @@
       "vendor_desc": "",
       "vendor_icons": [
         "https://img9.doubanio.com/f/frodo/fbc90f355fc45d5d2056e0d88c697f9414b56b44/pics/vendors/tencent.png",
-        "https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png",
+        "https://img9.doubanio.com/f/frodo/88a62f5e0cf9981c910e60f4421c3e66aac2c9bc/pics/vendors/bilibili.png",
         "https://img3.doubanio.com/f/frodo/6fa5caade3ca480ccd95f455ee4d195ee342eb90/pics/vendors/youku.png"
       ],
       "year": "2015"
@@ -9224,7 +9231,7 @@
         "2013-07-26(中国大陆)"
       ],
       "rating": {
-        "count": 286646,
+        "count": 286661,
         "max": 10,
         "star_count": 4,
         "value": 7.9
@@ -9239,7 +9246,7 @@
       "vendor_desc": "",
       "vendor_icons": [
         "https://img9.doubanio.com/f/frodo/fbc90f355fc45d5d2056e0d88c697f9414b56b44/pics/vendors/tencent.png",
-        "https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png",
+        "https://img9.doubanio.com/f/frodo/88a62f5e0cf9981c910e60f4421c3e66aac2c9bc/pics/vendors/bilibili.png",
         "https://img3.doubanio.com/f/frodo/6fa5caade3ca480ccd95f455ee4d195ee342eb90/pics/vendors/youku.png"
       ],
       "year": "2013"
@@ -9377,7 +9384,7 @@
         "2011-05-12(中国大陆)"
       ],
       "rating": {
-        "count": 399603,
+        "count": 399628,
         "max": 10,
         "star_count": 4,
         "value": 8.5
@@ -9392,8 +9399,8 @@
       "vendor_desc": "",
       "vendor_icons": [
         "https://img9.doubanio.com/f/frodo/fbc90f355fc45d5d2056e0d88c697f9414b56b44/pics/vendors/tencent.png",
-        "https://img3.doubanio.com/f/frodo/6fa5caade3ca480ccd95f455ee4d195ee342eb90/pics/vendors/youku.png",
-        "https://img9.doubanio.com/f/frodo/88a62f5e0cf9981c910e60f4421c3e66aac2c9bc/pics/vendors/bilibili.png"
+        "https://img9.doubanio.com/f/frodo/88a62f5e0cf9981c910e60f4421c3e66aac2c9bc/pics/vendors/bilibili.png",
+        "https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png"
       ],
       "year": "2011"
     },
@@ -9500,7 +9507,7 @@
         "2009-04-15(中国大陆)"
       ],
       "rating": {
-        "count": 193596,
+        "count": 193614,
         "max": 10,
         "star_count": 4,
         "value": 7.9
@@ -9516,7 +9523,7 @@
       "vendor_icons": [
         "https://img9.doubanio.com/f/frodo/fbc90f355fc45d5d2056e0d88c697f9414b56b44/pics/vendors/tencent.png",
         "https://img3.doubanio.com/f/frodo/6fa5caade3ca480ccd95f455ee4d195ee342eb90/pics/vendors/youku.png",
-        "https://img9.doubanio.com/f/frodo/88a62f5e0cf9981c910e60f4421c3e66aac2c9bc/pics/vendors/bilibili.png"
+        "https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png"
       ],
       "year": "2009"
     },
@@ -9629,7 +9636,7 @@
         "2006-06-16(美国)"
       ],
       "rating": {
-        "count": 170232,
+        "count": 170246,
         "max": 10,
         "star_count": 3.5,
         "value": 7.1
@@ -9644,7 +9651,7 @@
       "vendor_desc": "",
       "vendor_icons": [
         "https://img9.doubanio.com/f/frodo/fbc90f355fc45d5d2056e0d88c697f9414b56b44/pics/vendors/tencent.png",
-        "https://img9.doubanio.com/f/frodo/88a62f5e0cf9981c910e60f4421c3e66aac2c9bc/pics/vendors/bilibili.png",
+        "https://img3.doubanio.com/f/frodo/6fa5caade3ca480ccd95f455ee4d195ee342eb90/pics/vendors/youku.png",
         "https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png"
       ],
       "year": "2006"
@@ -9776,7 +9783,7 @@
         "2003-06-03(美国)"
       ],
       "rating": {
-        "count": 172415,
+        "count": 172425,
         "max": 10,
         "star_count": 4,
         "value": 7.5
@@ -9791,8 +9798,8 @@
       "vendor_desc": "",
       "vendor_icons": [
         "https://img9.doubanio.com/f/frodo/fbc90f355fc45d5d2056e0d88c697f9414b56b44/pics/vendors/tencent.png",
-        "https://img3.doubanio.com/f/frodo/6fa5caade3ca480ccd95f455ee4d195ee342eb90/pics/vendors/youku.png",
-        "https://img9.doubanio.com/f/frodo/88a62f5e0cf9981c910e60f4421c3e66aac2c9bc/pics/vendors/bilibili.png"
+        "https://img9.doubanio.com/f/frodo/88a62f5e0cf9981c910e60f4421c3e66aac2c9bc/pics/vendors/bilibili.png",
+        "https://img3.doubanio.com/f/frodo/6fa5caade3ca480ccd95f455ee4d195ee342eb90/pics/vendors/youku.png"
       ],
       "year": "2003"
     },
@@ -9923,7 +9930,7 @@
         "2001-06-22(美国)"
       ],
       "rating": {
-        "count": 226767,
+        "count": 226781,
         "max": 10,
         "star_count": 4,
         "value": 7.9
@@ -10102,7 +10109,7 @@
         "2023-05-17(中国大陆)"
       ],
       "rating": {
-        "count": 201103,
+        "count": 201108,
         "max": 10,
         "star_count": 3,
         "value": 6.1
@@ -10402,7 +10409,7 @@
         "2023-07-20(中国大陆)"
       ],
       "rating": {
-        "count": 1304074,
+        "count": 1304144,
         "max": 10,
         "star_count": 4,
         "value": 7.7
@@ -10417,8 +10424,8 @@
       "vendor_desc": "",
       "vendor_icons": [
         "https://img9.doubanio.com/f/frodo/fbc90f355fc45d5d2056e0d88c697f9414b56b44/pics/vendors/tencent.png",
-        "https://img3.doubanio.com/f/frodo/6fa5caade3ca480ccd95f455ee4d195ee342eb90/pics/vendors/youku.png",
-        "https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png"
+        "https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png",
+        "https://img3.doubanio.com/f/frodo/6fa5caade3ca480ccd95f455ee4d195ee342eb90/pics/vendors/youku.png"
       ],
       "year": "2023"
     },
@@ -10563,7 +10570,7 @@
         "2022-12-23(中国大陆)"
       ],
       "rating": {
-        "count": 128803,
+        "count": 128821,
         "max": 10,
         "star_count": 4,
         "value": 8.1
@@ -10659,7 +10666,7 @@
         "2023-09-06(奇幻电影节)"
       ],
       "rating": {
-        "count": 1627,
+        "count": 1628,
         "max": 10,
         "star_count": 2.5,
         "value": 5
@@ -10821,7 +10828,7 @@
         "2024-04-04(中国大陆)"
       ],
       "rating": {
-        "count": 26297,
+        "count": 26299,
         "max": 10,
         "star_count": 2,
         "value": 4.2
@@ -11523,7 +11530,7 @@
         "2021-10-01(美国)"
       ],
       "rating": {
-        "count": 217082,
+        "count": 217121,
         "max": 10,
         "star_count": 2.5,
         "value": 5.1
@@ -11677,7 +11684,7 @@
         "2024-05-24(中国大陆)"
       ],
       "rating": {
-        "count": 45797,
+        "count": 45802,
         "max": 10,
         "star_count": 3.5,
         "value": 6.6
@@ -11692,8 +11699,8 @@
       "vendor_desc": "",
       "vendor_icons": [
         "https://img9.doubanio.com/f/frodo/fbc90f355fc45d5d2056e0d88c697f9414b56b44/pics/vendors/tencent.png",
-        "https://img3.doubanio.com/f/frodo/6fa5caade3ca480ccd95f455ee4d195ee342eb90/pics/vendors/youku.png",
-        "https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png"
+        "https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png",
+        "https://img2.doubanio.com/f/frodo/8e1b7f8b48804cf759fc411e75d62c5ffd4f8f42/pics/vendors/migu_video.png"
       ],
       "year": "2024"
     },
@@ -11835,7 +11842,7 @@
         "2024-03-29(美国/中国大陆)"
       ],
       "rating": {
-        "count": 201197,
+        "count": 201213,
         "max": 10,
         "star_count": 3,
         "value": 6.5
@@ -11850,8 +11857,8 @@
       "vendor_desc": "",
       "vendor_icons": [
         "https://img9.doubanio.com/f/frodo/fbc90f355fc45d5d2056e0d88c697f9414b56b44/pics/vendors/tencent.png",
-        "https://img9.doubanio.com/f/frodo/88a62f5e0cf9981c910e60f4421c3e66aac2c9bc/pics/vendors/bilibili.png",
-        "https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png"
+        "https://img2.doubanio.com/f/frodo/8e1b7f8b48804cf759fc411e75d62c5ffd4f8f42/pics/vendors/migu_video.png",
+        "https://img3.doubanio.com/f/frodo/6fa5caade3ca480ccd95f455ee4d195ee342eb90/pics/vendors/youku.png"
       ],
       "year": "2024"
     },
@@ -11955,7 +11962,7 @@
         "2023-10-26(泰国)"
       ],
       "rating": {
-        "count": 6903,
+        "count": 6906,
         "max": 10,
         "star_count": 3,
         "value": 5.5
@@ -12067,7 +12074,7 @@
         "2023-12-28(德国)"
       ],
       "rating": {
-        "count": 5915,
+        "count": 5916,
         "max": 10,
         "star_count": 3,
         "value": 5.8
@@ -12224,7 +12231,7 @@
         "2024-03-08(中国大陆)"
       ],
       "rating": {
-        "count": 567678,
+        "count": 568660,
         "max": 10,
         "star_count": 4,
         "value": 8.1
@@ -12239,8 +12246,8 @@
       "vendor_desc": "",
       "vendor_icons": [
         "https://img9.doubanio.com/f/frodo/fbc90f355fc45d5d2056e0d88c697f9414b56b44/pics/vendors/tencent.png",
-        "https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png",
-        "https://img2.doubanio.com/f/frodo/8e1b7f8b48804cf759fc411e75d62c5ffd4f8f42/pics/vendors/migu_video.png"
+        "https://img2.doubanio.com/f/frodo/8e1b7f8b48804cf759fc411e75d62c5ffd4f8f42/pics/vendors/migu_video.png",
+        "https://img9.doubanio.com/f/frodo/88a62f5e0cf9981c910e60f4421c3e66aac2c9bc/pics/vendors/bilibili.png"
       ],
       "year": "2024"
     },
@@ -12385,7 +12392,7 @@
         "2023-12-15(美国点映)"
       ],
       "rating": {
-        "count": 18762,
+        "count": 18766,
         "max": 10,
         "star_count": 2.5,
         "value": 5.3
@@ -12515,7 +12522,7 @@
         "2018-03-02(中国大陆)"
       ],
       "rating": {
-        "count": 503087,
+        "count": 503102,
         "max": 10,
         "star_count": 4,
         "value": 8.4
@@ -12530,8 +12537,8 @@
       "vendor_desc": "",
       "vendor_icons": [
         "https://img9.doubanio.com/f/frodo/fbc90f355fc45d5d2056e0d88c697f9414b56b44/pics/vendors/tencent.png",
-        "https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png",
-        "https://img3.doubanio.com/f/frodo/6fa5caade3ca480ccd95f455ee4d195ee342eb90/pics/vendors/youku.png"
+        "https://img3.doubanio.com/f/frodo/6fa5caade3ca480ccd95f455ee4d195ee342eb90/pics/vendors/youku.png",
+        "https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png"
       ],
       "year": "2015"
     },
@@ -13080,7 +13087,7 @@
         "2023-03-31(美国/中国大陆)"
       ],
       "rating": {
-        "count": 181082,
+        "count": 181104,
         "max": 10,
         "star_count": 4,
         "value": 7.6
@@ -13095,8 +13102,8 @@
       "vendor_desc": "",
       "vendor_icons": [
         "https://img9.doubanio.com/f/frodo/fbc90f355fc45d5d2056e0d88c697f9414b56b44/pics/vendors/tencent.png",
-        "https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png",
-        "https://img3.doubanio.com/f/frodo/6fa5caade3ca480ccd95f455ee4d195ee342eb90/pics/vendors/youku.png"
+        "https://img9.doubanio.com/f/frodo/88a62f5e0cf9981c910e60f4421c3e66aac2c9bc/pics/vendors/bilibili.png",
+        "https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png"
       ],
       "year": "2023"
     },
@@ -13564,7 +13571,7 @@
         "2023-03-17(美国/中国大陆)"
       ],
       "rating": {
-        "count": 68178,
+        "count": 68187,
         "max": 10,
         "star_count": 2.5,
         "value": 5.3
@@ -13695,7 +13702,7 @@
         "2016-02-12(美国)"
       ],
       "rating": {
-        "count": 524780,
+        "count": 524841,
         "max": 10,
         "star_count": 4,
         "value": 7.9
@@ -13711,7 +13718,7 @@
       "vendor_icons": [
         "https://img9.doubanio.com/f/frodo/fbc90f355fc45d5d2056e0d88c697f9414b56b44/pics/vendors/tencent.png",
         "https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png",
-        "https://img3.doubanio.com/f/frodo/6fa5caade3ca480ccd95f455ee4d195ee342eb90/pics/vendors/youku.png"
+        "https://img9.doubanio.com/f/frodo/88a62f5e0cf9981c910e60f4421c3e66aac2c9bc/pics/vendors/bilibili.png"
       ],
       "year": "2016"
     },
@@ -13837,7 +13844,7 @@
         "2017-06-02(中国大陆)"
       ],
       "rating": {
-        "count": 489908,
+        "count": 489923,
         "max": 10,
         "star_count": 3.5,
         "value": 7.1
@@ -13852,7 +13859,7 @@
       "vendor_desc": "",
       "vendor_icons": [
         "https://img9.doubanio.com/f/frodo/fbc90f355fc45d5d2056e0d88c697f9414b56b44/pics/vendors/tencent.png",
-        "https://img9.doubanio.com/f/frodo/88a62f5e0cf9981c910e60f4421c3e66aac2c9bc/pics/vendors/bilibili.png",
+        "https://img3.doubanio.com/f/frodo/6fa5caade3ca480ccd95f455ee4d195ee342eb90/pics/vendors/youku.png",
         "https://img2.doubanio.com/f/frodo/8e1b7f8b48804cf759fc411e75d62c5ffd4f8f42/pics/vendors/migu_video.png"
       ],
       "year": "2017"
@@ -14066,7 +14073,7 @@
         "2018-12-07(中国大陆)"
       ],
       "rating": {
-        "count": 928894,
+        "count": 928918,
         "max": 10,
         "star_count": 4,
         "value": 7.6
@@ -14081,7 +14088,7 @@
       "vendor_desc": "",
       "vendor_icons": [
         "https://img9.doubanio.com/f/frodo/fbc90f355fc45d5d2056e0d88c697f9414b56b44/pics/vendors/tencent.png",
-        "https://img3.doubanio.com/f/frodo/6fa5caade3ca480ccd95f455ee4d195ee342eb90/pics/vendors/youku.png",
+        "https://img2.doubanio.com/f/frodo/8e1b7f8b48804cf759fc411e75d62c5ffd4f8f42/pics/vendors/migu_video.png",
         "https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png"
       ],
       "year": "2018"
@@ -14196,7 +14203,7 @@
         "2018-04-13(中国大陆)"
       ],
       "rating": {
-        "count": 395974,
+        "count": 395995,
         "max": 10,
         "star_count": 3.5,
         "value": 7.2
@@ -14211,8 +14218,8 @@
       "vendor_desc": "",
       "vendor_icons": [
         "https://img9.doubanio.com/f/frodo/fbc90f355fc45d5d2056e0d88c697f9414b56b44/pics/vendors/tencent.png",
-        "https://img2.doubanio.com/f/frodo/8e1b7f8b48804cf759fc411e75d62c5ffd4f8f42/pics/vendors/migu_video.png",
-        "https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png"
+        "https://img3.doubanio.com/f/frodo/6fa5caade3ca480ccd95f455ee4d195ee342eb90/pics/vendors/youku.png",
+        "https://img2.doubanio.com/f/frodo/8e1b7f8b48804cf759fc411e75d62c5ffd4f8f42/pics/vendors/migu_video.png"
       ],
       "year": "2018"
     },
@@ -14452,7 +14459,7 @@
         "2018-11-09(中国大陆)"
       ],
       "rating": {
-        "count": 894857,
+        "count": 894907,
         "max": 10,
         "star_count": 3.5,
         "value": 7.2
@@ -14467,7 +14474,7 @@
       "vendor_desc": "",
       "vendor_icons": [
         "https://img9.doubanio.com/f/frodo/fbc90f355fc45d5d2056e0d88c697f9414b56b44/pics/vendors/tencent.png",
-        "https://img9.doubanio.com/f/frodo/88a62f5e0cf9981c910e60f4421c3e66aac2c9bc/pics/vendors/bilibili.png",
+        "https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png",
         "https://img2.doubanio.com/f/frodo/8e1b7f8b48804cf759fc411e75d62c5ffd4f8f42/pics/vendors/migu_video.png"
       ],
       "year": "2018"
@@ -14621,7 +14628,7 @@
         "2019-02-22(中国大陆)"
       ],
       "rating": {
-        "count": 644487,
+        "count": 644523,
         "max": 10,
         "star_count": 4,
         "value": 7.5
@@ -14636,8 +14643,8 @@
       "vendor_desc": "",
       "vendor_icons": [
         "https://img9.doubanio.com/f/frodo/fbc90f355fc45d5d2056e0d88c697f9414b56b44/pics/vendors/tencent.png",
-        "https://img3.doubanio.com/f/frodo/6fa5caade3ca480ccd95f455ee4d195ee342eb90/pics/vendors/youku.png",
-        "https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png"
+        "https://img9.doubanio.com/f/frodo/88a62f5e0cf9981c910e60f4421c3e66aac2c9bc/pics/vendors/bilibili.png",
+        "https://img3.doubanio.com/f/frodo/6fa5caade3ca480ccd95f455ee4d195ee342eb90/pics/vendors/youku.png"
       ],
       "year": "2019"
     },
@@ -14775,7 +14782,7 @@
         "2021-10-22(美国/中国大陆)"
       ],
       "rating": {
-        "count": 795969,
+        "count": 796676,
         "max": 10,
         "star_count": 4,
         "value": 7.7
@@ -14790,7 +14797,7 @@
       "vendor_desc": "",
       "vendor_icons": [
         "https://img9.doubanio.com/f/frodo/fbc90f355fc45d5d2056e0d88c697f9414b56b44/pics/vendors/tencent.png",
-        "https://img3.doubanio.com/f/frodo/6fa5caade3ca480ccd95f455ee4d195ee342eb90/pics/vendors/youku.png",
+        "https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png",
         "https://img9.doubanio.com/f/frodo/88a62f5e0cf9981c910e60f4421c3e66aac2c9bc/pics/vendors/bilibili.png"
       ],
       "year": "2021"
@@ -14914,7 +14921,7 @@
         "2018-03-30(中国大陆)"
       ],
       "rating": {
-        "count": 1547855,
+        "count": 1547959,
         "max": 10,
         "star_count": 4.5,
         "value": 8.6
@@ -14929,8 +14936,8 @@
       "vendor_desc": "",
       "vendor_icons": [
         "https://img9.doubanio.com/f/frodo/fbc90f355fc45d5d2056e0d88c697f9414b56b44/pics/vendors/tencent.png",
-        "https://img9.doubanio.com/f/frodo/88a62f5e0cf9981c910e60f4421c3e66aac2c9bc/pics/vendors/bilibili.png",
-        "https://img3.doubanio.com/f/frodo/6fa5caade3ca480ccd95f455ee4d195ee342eb90/pics/vendors/youku.png"
+        "https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png",
+        "https://img9.doubanio.com/f/frodo/88a62f5e0cf9981c910e60f4421c3e66aac2c9bc/pics/vendors/bilibili.png"
       ],
       "year": "2018"
     },
@@ -15191,7 +15198,7 @@
         "2010-09-24(纽约电影节)"
       ],
       "rating": {
-        "count": 512066,
+        "count": 512104,
         "max": 10,
         "star_count": 4,
         "value": 8.2
@@ -15356,7 +15363,7 @@
         "2017-11-24(中国大陆)"
       ],
       "rating": {
-        "count": 2044083,
+        "count": 2044363,
         "max": 10,
         "star_count": 4.5,
         "value": 9.1
@@ -15371,8 +15378,8 @@
       "vendor_desc": "",
       "vendor_icons": [
         "https://img9.doubanio.com/f/frodo/fbc90f355fc45d5d2056e0d88c697f9414b56b44/pics/vendors/tencent.png",
-        "https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png",
-        "https://img9.doubanio.com/f/frodo/88a62f5e0cf9981c910e60f4421c3e66aac2c9bc/pics/vendors/bilibili.png"
+        "https://img9.doubanio.com/f/frodo/88a62f5e0cf9981c910e60f4421c3e66aac2c9bc/pics/vendors/bilibili.png",
+        "https://img3.doubanio.com/f/frodo/6fa5caade3ca480ccd95f455ee4d195ee342eb90/pics/vendors/youku.png"
       ],
       "year": "2017"
     },
